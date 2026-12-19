@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <title data-i18n="extName">Subnest</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="manager.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" width="28" height="28">
+      <div>
+        <h1 data-i18n="mySubsTitle">Mes abonnements YouTube</h1>
+        <p id="stats" class="muted"></p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="btn-sync" class="primary" data-i18n="syncWithYt">Synchroniser avec YouTube</button>
+      <button id="btn-import" data-i18n="import">Importer…</button>
+      <details class="menu" id="export-menu">
+        <summary class="btn" data-i18n="export">Exporter ▾</summary>
+        <div class="menu-list">
+          <button id="btn-export-json" data-i18n="exportJson">Sauvegarde complète avec groupes (.json)</button>
+          <button id="btn-export-csv" data-i18n="exportCsv">Vue actuelle, format Google Takeout (.csv)</button>
+        </div>
+      </details>
+      <button id="btn-settings" title="Réglages et diagnostic" data-i18n="settingsBtn" data-i18n-title="settingsDiagTip">⚙ Réglages</button>
+      <input type="file" id="file-input" accept=".json,.csv,.txt,text/csv,application/json,text/plain" hidden>
+    </div>
+  </header>
+
+  <div id="perm-banner" class="banner warn" hidden>
+    <span data-i18n="permBanner">L'extension a besoin de l'accès à youtube.com pour lire vos abonnements.</span>
+    <button id="btn-perm" class="primary" data-i18n="allow">Autoriser</button>
+  </div>
+  <div id="job-banner" class="banner" hidden></div>
+  <div id="restore-banner" class="banner warn" hidden></div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <ul id="nav" class="nav"></ul>
+      <h2 class="side-title" data-i18n="groupsMini">Groupes</h2>
+      <ul id="groups" class="nav"></ul>
+      <form id="new-group" class="new-group">
+        <input id="new-group-name" type="text" placeholder="Nouveau groupe…" data-i18n-placeholder="newGroupPh" maxlength="60" autocomplete="off">
+        <button type="submit" title="Créer le groupe" data-i18n-title="createTheGroup">＋</button>
+      </form>
+      <p class="hint muted" data-i18n="dragHint">Astuce : glissez des chaînes sur un groupe pour les y ranger.</p>
+    </aside>
+
+    <main class="main">
+      <div class="toolbar">
+        <div class="tabs" role="tablist">
+          <button class="tab" data-tab="channels" role="tab" data-i18n="colChannels">Chaînes</button>
+          <button class="tab" data-tab="videos" role="tab" data-i18n="tabLatest">Dernières vidéos</button>
+          <button class="tab" data-tab="columns" role="tab" data-i18n="tabColumns">Colonnes</button>
+        </div>
+        <input id="search" type="search" placeholder="Rechercher une chaîne…" data-i18n-placeholder="searchChannelPh" autocomplete="off">
+        <select id="sort" title="Trier" data-i18n-title="sortTip">
+          <option value="title">A → Z</option>
+          <option value="recent" data-i18n="sortAdded">Abonnements les plus récents</option>
+          <option value="groups" data-i18n="sortGroups">Nombre de groupes</option>
+          <option value="lastWatched" data-i18n="sortLastWatched">Regardées il y a le plus longtemps</option>
+          <option value="lastVideo" data-i18n="sortLastVideo">Dernière vidéo la plus ancienne</option>
+          <option value="frequency" data-i18n="sortFrequency">Publient le plus souvent</option>
+        </select>
+        <select id="watch-filter" title="Regardée" data-i18n-title="watchFilterTip">
+          <option value="any" data-i18n="wfAny">Regardées : toutes</option>
+          <option value="never" data-i18n="wfNever">Jamais regardées</option>
+          <option value="1" data-i18n="wf1">Pas regardées depuis 1 mois</option>
+          <option value="3" data-i18n="wf3">Pas regardées depuis 3 mois</option>
+          <option value="6" data-i18n="wf6">Pas regardées depuis 6 mois</option>
+          <option value="12" data-i18n="wf12">Pas regardées depuis 1 an</option>
+        </select>
+        <span id="video-toggles" class="toggles" hidden>
+          <label class="check"><input type="checkbox" id="hide-watched"> <span data-i18n="hideWatched">Masquer les vues</span></label>
+          <label class="check"><input type="checkbox" id="hide-shorts" checked> <span data-i18n="hideShorts">Masquer les Shorts</span></label>
+        </span>
+      </div>
+
+      <div id="quick-filters" class="quick-filters" hidden></div>
+      <div id="bulk" class="bulk" hidden></div>
+      <h2 id="view-title" class="view-title"></h2>
+      <div id="content"></div>
+    </main>
+  </div>
+
+  <dialog id="settings-dialog" class="dialog">
+    <button id="settings-close" class="dialog-close" title="Fermer" data-i18n-title="close">✕</button>
+    <div id="settings-body"></div>
+  </dialog>
+
+  <dialog id="group-dialog" class="dialog">
+    <button id="group-close" class="dialog-close" title="Fermer" data-i18n-title="close">✕</button>
+    <div id="group-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="common.js"></script>
+  <script src="search.js"></script>
+  <script src="manager.js"></script>
+</body>
+</html>

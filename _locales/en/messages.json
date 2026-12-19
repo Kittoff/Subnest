@@ -1,0 +1,1217 @@
+{
+ "extName": {
+  "message": "Subnest – Organize your YouTube subscriptions"
+ },
+ "extShort": {
+  "message": "Subnest"
+ },
+ "extDesc": {
+  "message": "Sort your YouTube subscriptions into groups, see the latest videos per group, export and import your subscriptions."
+ },
+ "popupTitle": {
+  "message": "Subnest"
+ },
+ "mySubsTitle": {
+  "message": "My YouTube subscriptions"
+ },
+ "import": {
+  "message": "Import…"
+ },
+ "export": {
+  "message": "Export ▾"
+ },
+ "exportJson": {
+  "message": "Full backup with groups (.json)"
+ },
+ "exportCsv": {
+  "message": "Current view, Google Takeout format (.csv)"
+ },
+ "settingsDiagTip": {
+  "message": "Settings and diagnostics"
+ },
+ "settingsBtn": {
+  "message": "⚙ Settings"
+ },
+ "permBanner": {
+  "message": "The extension needs access to youtube.com to read your subscriptions."
+ },
+ "allow": {
+  "message": "Allow"
+ },
+ "createTheGroup": {
+  "message": "Create the group"
+ },
+ "dragHint": {
+  "message": "Tip: drag channels onto a group to organize them."
+ },
+ "tabLatest": {
+  "message": "Latest videos"
+ },
+ "tabColumns": {
+  "message": "Columns"
+ },
+ "searchChannelPh": {
+  "message": "Search: name, topic (sports, cooking…), language (Japanese…)"
+ },
+ "sortTip": {
+  "message": "Sort"
+ },
+ "sortAdded": {
+  "message": "Most recent subscriptions"
+ },
+ "sortGroups": {
+  "message": "Number of groups"
+ },
+ "showGroupsInYt": {
+  "message": "Show my groups in YouTube"
+ },
+ "openManager": {
+  "message": "Open manager"
+ },
+ "syncNow": {
+  "message": "Sync now"
+ },
+ "popupStats": {
+  "message": "$1 subscription(s) · $2 group(s) · synced $3"
+ },
+ "notSyncedYet": {
+  "message": "Not synced with YouTube yet."
+ },
+ "close": {
+  "message": "Close"
+ },
+ "closeEsc": {
+  "message": "Close (Esc)"
+ },
+ "cancel": {
+  "message": "Cancel"
+ },
+ "delete": {
+  "message": "Delete"
+ },
+ "save": {
+  "message": "Save"
+ },
+ "create": {
+  "message": "Create"
+ },
+ "select": {
+  "message": "Select"
+ },
+ "selectAll": {
+  "message": "select all"
+ },
+ "deselectAll": {
+  "message": "Deselect all"
+ },
+ "loading": {
+  "message": "Loading…"
+ },
+ "never": {
+  "message": "never"
+ },
+ "justNow": {
+  "message": "just now"
+ },
+ "errGeneric": {
+  "message": "error"
+ },
+ "failedX": {
+  "message": "Failed: $1"
+ },
+ "failedLower": {
+  "message": "failed"
+ },
+ "nViewsFmt": {
+  "message": "$1 views"
+ },
+ "nChannels": {
+  "message": "$1 channel(s)"
+ },
+ "nVideos": {
+  "message": "$1 video(s)"
+ },
+ "nNewVideos": {
+  "message": "$1 new video(s)"
+ },
+ "nGroups": {
+  "message": "$1 groups"
+ },
+ "nMonths": {
+  "message": "$1 months"
+ },
+ "oneYear": {
+  "message": "1 year"
+ },
+ "twoYears": {
+  "message": "2 years"
+ },
+ "nMin": {
+  "message": "$1 min"
+ },
+ "nHours": {
+  "message": "$1 h"
+ },
+ "all": {
+  "message": "All"
+ },
+ "viewAll": {
+  "message": "All my subscriptions"
+ },
+ "viewNone": {
+  "message": "No group"
+ },
+ "viewUnsub": {
+  "message": "Not subscribed"
+ },
+ "viewInactive": {
+  "message": "Inactive channels"
+ },
+ "viewStats": {
+  "message": "Statistics"
+ },
+ "statsLine": {
+  "message": "$1 subscription(s) · $2 group(s) · last sync: $3"
+ },
+ "groupsMini": {
+  "message": "Groups"
+ },
+ "myGroups": {
+  "message": "My groups"
+ },
+ "manageGroups": {
+  "message": "Manage groups"
+ },
+ "manage": {
+  "message": "Manage"
+ },
+ "searchGroup": {
+  "message": "Search groups"
+ },
+ "createGroup": {
+  "message": "Create a group"
+ },
+ "createGroupPlus": {
+  "message": "＋ Create a group"
+ },
+ "newGroupPh": {
+  "message": "New group…"
+ },
+ "colGroup": {
+  "message": "Group"
+ },
+ "colChannels": {
+  "message": "Channels"
+ },
+ "tabVideos": {
+  "message": "Videos"
+ },
+ "errNoYtTab": {
+  "message": "Can't reach the YouTube tab. Open youtube.com, sign in, then try again."
+ },
+ "errNoReply": {
+  "message": "No response from the YouTube tab."
+ },
+ "syncReading": {
+  "message": "Reading your subscriptions on YouTube…"
+ },
+ "syncDone": {
+  "message": "$1 subscriptions synced"
+ },
+ "syncDelta": {
+  "message": "$1 new, $2 removed"
+ },
+ "ruledN": {
+  "message": "$1 organized automatically."
+ },
+ "syncWithYt": {
+  "message": "Sync with YouTube"
+ },
+ "syncEmpty": {
+  "message": "YouTube returned no channels. Nothing was changed (YouTube may have changed its page)."
+ },
+ "fileUnreadable": {
+  "message": "Unreadable file: $1"
+ },
+ "importNone": {
+  "message": "No YouTube channels found in this file."
+ },
+ "resolving": {
+  "message": "Looking up $1 channel(s) on YouTube…"
+ },
+ "importedN": {
+  "message": "$1 channel(s) imported"
+ },
+ "importedGroups": {
+  "message": "$1 group(s)"
+ },
+ "importedLost": {
+  "message": "$1 not found"
+ },
+ "importMissing": {
+  "message": "$1 aren't in your subscriptions."
+ },
+ "importAllSubbed": {
+  "message": "You're already subscribed to all of them."
+ },
+ "subscribeToN": {
+  "message": "Subscribe to $1 channel(s)"
+ },
+ "jobBusy": {
+  "message": "An operation is already running."
+ },
+ "confirmSub": {
+  "message": "Subscribe to $1 channel(s) on your YouTube account?\n\nThis takes about $2 min (one channel every 2–3 seconds to avoid being blocked by YouTube). Keep the YouTube tab open during the operation."
+ },
+ "confirmUnsub": {
+  "message": "Unsubscribe from $1 channel(s) on your YouTube account?\n\nThis takes about $2 min (one channel every 2–3 seconds to avoid being blocked by YouTube). Keep the YouTube tab open during the operation."
+ },
+ "jobLabelSub": {
+  "message": "Subscribing"
+ },
+ "jobLabelUnsub": {
+  "message": "Unsubscribing"
+ },
+ "jobRunning": {
+  "message": "$1 in progress: $2 / $3"
+ },
+ "jobFails": {
+  "message": "$1 failed"
+ },
+ "jobDone": {
+  "message": "$1 complete: $2 succeeded"
+ },
+ "jobCancelled": {
+  "message": "$1 cancelled after $2 / $3."
+ },
+ "jobInterrupted": {
+  "message": "$1 interrupted at $2 / $3 (was the YouTube tab closed?)."
+ },
+ "jobStopped": {
+  "message": "$1 stopped: $2 ($3 succeeded)."
+ },
+ "jobBusyTab": {
+  "message": "An operation is already running in this tab."
+ },
+ "tooManyFails": {
+  "message": "Too many failures in a row: YouTube may be limiting requests. Try again later."
+ },
+ "addedToGroup": {
+  "message": "$1 channel(s) added to \"$2\"."
+ },
+ "promptRename": {
+  "message": "New group name:"
+ },
+ "promptNewGroup": {
+  "message": "Name of the new group:"
+ },
+ "confirmDeleteGroup": {
+  "message": "Delete the group \"$1\"? The channels stay in your subscriptions."
+ },
+ "confirmForget": {
+  "message": "Remove $1 unsubscribed channel(s) from the list and from all groups?"
+ },
+ "editGroup": {
+  "message": "Edit group"
+ },
+ "editGroupHint": {
+  "message": "Edit (name, emoji, rules, notifications…)"
+ },
+ "changeColor": {
+  "message": "Change color"
+ },
+ "moveUp": {
+  "message": "Move up"
+ },
+ "moveDown": {
+  "message": "Move down"
+ },
+ "addToGroupMenu": {
+  "message": "Add to group…"
+ },
+ "newGroupMenu": {
+  "message": "＋ New group…"
+ },
+ "nSelected": {
+  "message": "$1 selected"
+ },
+ "removeFromX": {
+  "message": "Remove from \"$1\""
+ },
+ "subscribeN": {
+  "message": "Subscribe ($1)"
+ },
+ "unsubscribeN": {
+  "message": "Unsubscribe ($1)"
+ },
+ "forgetN": {
+  "message": "Remove from list ($1)"
+ },
+ "addToAGroup": {
+  "message": "Add to a group"
+ },
+ "plusGroup": {
+  "message": "＋ group"
+ },
+ "name": {
+  "message": "Name"
+ },
+ "color": {
+  "message": "Color"
+ },
+ "emoji": {
+  "message": "Emoji"
+ },
+ "emojiNone": {
+  "message": "None (color dot)"
+ },
+ "autoSorting": {
+  "message": "Automatic sorting"
+ },
+ "rulesHint": {
+  "message": "New channels whose name contains one of these words will be organized here (when syncing and when you subscribe). A channel you remove by hand is never put back."
+ },
+ "rulesPlaceholder": {
+  "message": "e.g. cooking, recipe, chef"
+ },
+ "rulesVideos": {
+  "message": "Also search the titles of their latest videos"
+ },
+ "noNewMatch": {
+  "message": "No new channels match."
+ },
+ "applyNow": {
+  "message": "Apply now to my subscriptions"
+ },
+ "notifications": {
+  "message": "Notifications"
+ },
+ "notifyGroup": {
+  "message": "Notify me of new videos in this group (even when YouTube is closed)"
+ },
+ "shareGroupTip": {
+  "message": "A file to send to someone: they can import it and subscribe to the whole group"
+ },
+ "shareGroup": {
+  "message": "Share this group (.json)"
+ },
+ "deleteGroup": {
+  "message": "Delete group"
+ },
+ "emptyTitle": {
+  "message": "No channels yet."
+ },
+ "emptyText": {
+  "message": "Fetch your subscriptions from YouTube (you must be signed in to YouTube in this browser), or import a file."
+ },
+ "columnsView": {
+  "message": "Column view"
+ },
+ "columnsSub": {
+  "message": "one column per group"
+ },
+ "noInactive": {
+  "message": "No inactive channels. 👍"
+ },
+ "runAnalysisHint": {
+  "message": "Run the analysis to find channels that no longer post."
+ },
+ "noMatch": {
+  "message": "No channels match your search."
+ },
+ "groupEmpty": {
+  "message": "This group is empty. Drag channels onto it, or select some and use \"Add to group\"."
+ },
+ "nothingHere": {
+  "message": "Nothing here."
+ },
+ "lastVideo": {
+  "message": "Last video $1"
+ },
+ "noVideoPublished": {
+  "message": "No videos published"
+ },
+ "notSubscribedTip": {
+  "message": "You aren't subscribed to this channel on YouTube"
+ },
+ "notSubscribed": {
+  "message": "not subscribed"
+ },
+ "allowYtFirst": {
+  "message": "Allow access to youtube.com first."
+ },
+ "allowYtBanner": {
+  "message": "Allow access to youtube.com first (banner at the top)."
+ },
+ "noChannelsInView": {
+  "message": "No channels in this view."
+ },
+ "nExported": {
+  "message": "$1 channel(s) exported."
+ },
+ "analyzing": {
+  "message": "Analyzing activity: $1 / $2 channel(s)…"
+ },
+ "analysisDone": {
+  "message": "Analysis complete: $1 channel(s) with no video in $2 months."
+ },
+ "noNewVideoSince": {
+  "message": "No new video for"
+ },
+ "rerunAnalysis": {
+  "message": "Run the analysis again"
+ },
+ "analyzeMyN": {
+  "message": "Analyze my $1 subscriptions"
+ },
+ "analyzedProgress": {
+  "message": "$1 / $2 channels analyzed. Select some, then \"Unsubscribe\"."
+ },
+ "analyzeHint": {
+  "message": "Reads each channel's public feed (about 1 second per 6 channels)."
+ },
+ "tileSubs": {
+  "message": "subscriptions"
+ },
+ "tileGroups": {
+  "message": "groups"
+ },
+ "tileNoGroup": {
+  "message": "channels without a group"
+ },
+ "tileMulti": {
+  "message": "channels in several groups"
+ },
+ "colVideos7": {
+  "message": "Videos in 7 days"
+ },
+ "mostActive": {
+  "message": "Most active channels (last 30 days)"
+ },
+ "noDataYet": {
+  "message": "No data yet."
+ },
+ "statsKnown": {
+  "message": "Videos known for $1 / $2 channel(s). To count everything, run the analysis in \"Inactive channels\"."
+ },
+ "createGroupsForColumns": {
+  "message": "Create groups to see one column per group."
+ },
+ "playAll": {
+  "message": "Play all"
+ },
+ "playAllBtn": {
+  "message": "▶ Play all"
+ },
+ "playAllTip": {
+  "message": "Plays the 50 latest unwatched videos in a row"
+ },
+ "playUnwatchedTip": {
+  "message": "Play unwatched videos in a row (50 max)"
+ },
+ "markAllSeen": {
+  "message": "✓ Mark all as watched"
+ },
+ "markAllSeenN": {
+  "message": "✓ Mark all as watched ($1)"
+ },
+ "markSeen": {
+  "message": "Mark as watched"
+ },
+ "markUnseen": {
+  "message": "Mark as unwatched"
+ },
+ "seenTag": {
+  "message": "WATCHED"
+ },
+ "addToPlaylist": {
+  "message": "Add to a playlist"
+ },
+ "addToPlaylistBtn": {
+  "message": "＋ Add to a playlist"
+ },
+ "addUnwatchedTip": {
+  "message": "Add unwatched videos (50 max) to a playlist"
+ },
+ "playlistBtn": {
+  "message": "＋ Playlist"
+ },
+ "loadingVideos": {
+  "message": "Loading videos…"
+ },
+ "allSeen": {
+  "message": "You've watched everything. 🎉"
+ },
+ "noRecentVideo": {
+  "message": "No recent videos."
+ },
+ "noVideo": {
+  "message": "No videos."
+ },
+ "onlyFirstN": {
+  "message": "Only the first $1 channels of this view are included: use smaller groups to see everything."
+ },
+ "loadingNofM": {
+  "message": "Loading… $1 / $2 channel(s)"
+ },
+ "nFailedLoad": {
+  "message": "$1 channel(s) couldn't be loaded."
+ },
+ "hideWatched": {
+  "message": "Hide watched"
+ },
+ "hideShorts": {
+  "message": "Hide Shorts"
+ },
+ "loadingPlaylists": {
+  "message": "Loading your playlists…"
+ },
+ "addNTo": {
+  "message": "Add $1 video(s) to:"
+ },
+ "addTo": {
+  "message": "Add to:"
+ },
+ "addNVideosTo": {
+  "message": "Add $1 videos to…"
+ },
+ "addToEllipsis": {
+  "message": "Add to…"
+ },
+ "cantReadPlaylists": {
+  "message": "Can't read your playlists: $1"
+ },
+ "addedCheck": {
+  "message": "✓ added"
+ },
+ "alreadyIn": {
+  "message": "already in"
+ },
+ "watchLater": {
+  "message": "Watch later"
+ },
+ "settingsTitle": {
+  "message": "Settings"
+ },
+ "setSidebar": {
+  "message": "Show \"My groups\" in the YouTube sidebar"
+ },
+ "setOwnerButton": {
+  "message": "\"Organize\" button next to the Subscribe button"
+ },
+ "setPrompt": {
+  "message": "Offer to organize a channel when I subscribe to it"
+ },
+ "setAutoSync": {
+  "message": "Sync my subscriptions automatically once a day"
+ },
+ "setHideShorts": {
+  "message": "Hide Shorts in video lists"
+ },
+ "setHideWatched": {
+  "message": "Hide videos already watched"
+ },
+ "setSubsFilter": {
+  "message": "Group filters on the YouTube Subscriptions page"
+ },
+ "setShortcuts": {
+  "message": "Keyboard shortcuts in YouTube (Alt+G, 1-9, ←/→, P, M)"
+ },
+ "setHoverCard": {
+  "message": "Channel card when hovering its name or avatar (with Subscribe and Organize)"
+ },
+ "themeLabel": {
+  "message": "Manager page theme:"
+ },
+ "themeYt": {
+  "message": "same as YouTube"
+ },
+ "themeLight": {
+  "message": "light"
+ },
+ "themeDark": {
+  "message": "dark"
+ },
+ "notifyEvery": {
+  "message": "Check for new videos for notifications every"
+ },
+ "notifyHint": {
+  "message": "Turn on notifications group by group (✎ next to the group)."
+ },
+ "backupDevices": {
+  "message": "Backup and devices"
+ },
+ "setSyncGroups": {
+  "message": "Sync my groups between my devices (through this browser's account)"
+ },
+ "syncGroupsHint": {
+  "message": "Chrome ↔ Chrome or Firefox ↔ Firefox, with browser sync turned on. When enabled, the groups most recently changed on one device replace those on the others."
+ },
+ "downloadsDenied": {
+  "message": "Download permission denied."
+ },
+ "setAutoBackup": {
+  "message": "Automatic copy to a file (Downloads/Subnest) whenever your groups change"
+ },
+ "backupSaved": {
+  "message": "Backup saved to Downloads/Subnest."
+ },
+ "backupNow": {
+  "message": "Back up now"
+ },
+ "checkDone": {
+  "message": "Check done."
+ },
+ "checkNotifNow": {
+  "message": "Check notifications now"
+ },
+ "nSortedAuto": {
+  "message": "$1 channel(s) organized automatically."
+ },
+ "nothingToSort": {
+  "message": "No channels to organize (or no rules defined)."
+ },
+ "applyAllRules": {
+  "message": "Apply all rules"
+ },
+ "diagnostic": {
+  "message": "Diagnostics"
+ },
+ "diagHint": {
+  "message": "If something doesn't work, run the test, then copy the report and send it."
+ },
+ "testYt": {
+  "message": "Test the connection to YouTube"
+ },
+ "copyReport": {
+  "message": "Copy report"
+ },
+ "clearLog": {
+  "message": "Clear log"
+ },
+ "testRunning": {
+  "message": "Testing… (a YouTube tab may open in the background)"
+ },
+ "reportCopied": {
+  "message": "Report copied to the clipboard."
+ },
+ "selectAndCopy": {
+  "message": "Select and copy the report (Ctrl+C)."
+ },
+ "groupTip": {
+  "message": "$1 · $2"
+ },
+ "organize": {
+  "message": "Organize"
+ },
+ "organizeX": {
+  "message": "Organize $1"
+ },
+ "organizeXTip": {
+  "message": "Organize \"$1\" into groups"
+ },
+ "thisChannel": {
+  "message": "this channel"
+ },
+ "inGroupsTip": {
+  "message": "Organized in: $1"
+ },
+ "organizeThisTip": {
+  "message": "Organize this channel into groups"
+ },
+ "shortcutsHint": {
+  "message": "Shortcuts: Alt+G open/close · 1-9 or ←/→ switch group · P play all · M mark all watched · Esc close"
+ },
+ "groupEmptyYt": {
+  "message": "This group is empty. Open a channel or a video, then use \"Organize\"."
+ },
+ "organizeIn": {
+  "message": "Organize in…"
+ },
+ "subscribedOrganize": {
+  "message": "Subscribed! Organize in…"
+ },
+ "addedByRule": {
+  "message": "Added by an automatic rule"
+ },
+ "autoTag": {
+  "message": "auto"
+ },
+ "cantLoadChannel": {
+  "message": "Can't load this channel."
+ },
+ "sortRecent": {
+  "message": "Latest"
+ },
+ "sortPopular": {
+  "message": "Popular"
+ },
+ "sortOldest": {
+  "message": "Oldest"
+ },
+ "sortUnavailable": {
+  "message": "Sorting unavailable for this channel."
+ },
+ "videosUnavailable": {
+  "message": "Videos unavailable."
+ },
+ "approxRanking": {
+  "message": "Approximate ranking (recent videos only)."
+ },
+ "confirmUnsubBtn": {
+  "message": "Confirm unsubscribe"
+ },
+ "unsubscribing": {
+  "message": "Unsubscribing…"
+ },
+ "subscribing": {
+  "message": "Subscribing…"
+ },
+ "autoOrganizedIn": {
+  "message": "Automatically organized in: $1"
+ },
+ "failedRetry": {
+  "message": "Failed — try again"
+ },
+ "subscribed": {
+  "message": "Subscribed ✓"
+ },
+ "subscribe": {
+  "message": "Subscribe"
+ },
+ "groupsLabel": {
+  "message": "Groups:"
+ },
+ "removeFromThisGroup": {
+  "message": "Remove from this group"
+ },
+ "addToThisGroup": {
+  "message": "Add to this group"
+ },
+ "viewChannel": {
+  "message": "View channel"
+ },
+ "ytReplied": {
+  "message": "YouTube responded $1"
+ },
+ "ytError": {
+  "message": "YouTube error $1"
+ },
+ "notLoggedIn": {
+  "message": "You aren't signed in to YouTube in this browser."
+ },
+ "cantReadSubsPage": {
+  "message": "Can't read the subscriptions page (YouTube may have changed)."
+ },
+ "nothingToAdd": {
+  "message": "Nothing to add."
+ },
+ "ytRefused": {
+  "message": "YouTube refused: $1"
+ },
+ "videosTabUnreadable": {
+  "message": "Videos tab unreadable"
+ },
+ "notifMany": {
+  "message": "$1: $2 new videos"
+ },
+ "notifOne": {
+  "message": "$1: $2"
+ },
+ "newTag": {
+  "message": "NEW"
+ },
+ "focusMode": {
+  "message": "Focus mode"
+ },
+ "focusTitle": {
+  "message": "Focus mode"
+ },
+ "focusOn": {
+  "message": "Turn on focus mode"
+ },
+ "focusHome": {
+  "message": "Replace the home page (recommendations) with the Subscriptions page"
+ },
+ "focusRelated": {
+  "message": "Hide suggestions next to videos"
+ },
+ "focusEndscreen": {
+  "message": "Hide end-of-video thumbnails"
+ },
+ "focusShorts": {
+  "message": "Hide Shorts everywhere"
+ },
+ "focusComments": {
+  "message": "Hide comments"
+ },
+ "shortsAsVideo": {
+  "message": "Open Shorts in the regular player"
+ },
+ "muteTitle": {
+  "message": "Hide everywhere"
+ },
+ "muteHint": {
+  "message": "These words and channels disappear from the home page, search and suggestions. To hide a channel, use \"🚫 Hide\" in its hover card."
+ },
+ "mutePlaceholder": {
+  "message": "Keywords to hide, separated by commas"
+ },
+ "unmute": {
+  "message": "Stop hiding"
+ },
+ "noMutedChannels": {
+  "message": "No hidden channels."
+ },
+ "muteChannel": {
+  "message": "Hide"
+ },
+ "muteChannelTip": {
+  "message": "Hide this channel everywhere (home, search, suggestions)"
+ },
+ "playbackTitle": {
+  "message": "Playback"
+ },
+ "speedPerChannel": {
+  "message": "Remember the playback speed of each channel"
+ },
+ "trackProgress": {
+  "message": "Remember started videos (\"In progress\" list) and when I last watched each channel"
+ },
+ "clearSpeeds": {
+  "message": "Forget saved speeds"
+ },
+ "speedsCleared": {
+  "message": "Speeds forgotten."
+ },
+ "clearHistory": {
+  "message": "Clear history (in progress and last watched)"
+ },
+ "clearHistoryConfirm": {
+  "message": "Clear the \"In progress\" list and the last-watched dates of channels?"
+ },
+ "historyCleared": {
+  "message": "History cleared."
+ },
+ "speedSaved": {
+  "message": "Speed $1 saved for $2"
+ },
+ "speedReset": {
+  "message": "Normal speed for $1"
+ },
+ "speedApplied": {
+  "message": "Speed $1 ($2)"
+ },
+ "inProgress": {
+  "message": "In progress"
+ },
+ "inProgressTip": {
+  "message": "Videos started but not finished"
+ },
+ "noProgress": {
+  "message": "No videos in progress."
+ },
+ "remaining": {
+  "message": "$1 left"
+ },
+ "resumeAt": {
+  "message": "stopped at $1 / $2"
+ },
+ "removeFromProgress": {
+  "message": "Remove from the list"
+ },
+ "clearProgress": {
+  "message": "Clear the list"
+ },
+ "clearProgressConfirm": {
+  "message": "Clear the list of videos in progress?"
+ },
+ "durAll": {
+  "message": "Any length"
+ },
+ "durShort": {
+  "message": "< 10 min"
+ },
+ "durMid": {
+  "message": "10 – 30 min"
+ },
+ "durLong": {
+  "message": "> 30 min"
+ },
+ "iHave": {
+  "message": "I have"
+ },
+ "minutes": {
+  "message": "min"
+ },
+ "budgetPlay": {
+  "message": "$1 video(s) · $2"
+ },
+ "budgetNone": {
+  "message": "No unwatched video fits in that time."
+ },
+ "durLoading": {
+  "message": "Loading durations…"
+ },
+ "undoUnsub": {
+  "message": "Resubscribe to these $1 channel(s)"
+ },
+ "undoUnsubHint": {
+  "message": "Last mass unsubscribe: $1"
+ },
+ "watchedAgo": {
+  "message": "Watched $1"
+ },
+ "neverWatched": {
+  "message": "Never watched"
+ },
+ "perMonth": {
+  "message": "$1 video(s)/month"
+ },
+ "trackingSince": {
+  "message": "\"Watched\" is tracked since $1"
+ },
+ "quickSelect": {
+  "message": "Quick select…"
+ },
+ "qsVisible": {
+  "message": "All displayed channels"
+ },
+ "qsInvert": {
+  "message": "Invert selection"
+ },
+ "qsNever": {
+  "message": "Never watched"
+ },
+ "qsNotWatched6": {
+  "message": "Not watched for 6 months"
+ },
+ "qsInactive6": {
+  "message": "No new video for 6 months"
+ },
+ "qsExcept": {
+  "message": "All except some groups…"
+ },
+ "qsNone": {
+  "message": "None"
+ },
+ "qsExceptTitle": {
+  "message": "All except these groups"
+ },
+ "qsExceptHint": {
+  "message": "The displayed channels will be selected, except those in the checked groups."
+ },
+ "sortLastWatched": {
+  "message": "Least recently watched"
+ },
+ "sortLastVideo": {
+  "message": "Oldest last video"
+ },
+ "sortFrequency": {
+  "message": "Post most often"
+ },
+ "watchFilterTip": {
+  "message": "Filter by when you last watched the channel"
+ },
+ "wfAny": {
+  "message": "Watched: all"
+ },
+ "wfNever": {
+  "message": "Never watched"
+ },
+ "wf1": {
+  "message": "Not watched for 1 month"
+ },
+ "wf3": {
+  "message": "Not watched for 3 months"
+ },
+ "wf6": {
+  "message": "Not watched for 6 months"
+ },
+ "wf12": {
+  "message": "Not watched for 1 year"
+ },
+ "importHistory": {
+  "message": "Import my YouTube history"
+ },
+ "importHistoryHint": {
+  "message": "Without it, the extension only knows what you've watched since $1, so almost everything looks \"never watched\"."
+ },
+ "historyImporting": {
+  "message": "Reading your YouTube history… (this may take a minute)"
+ },
+ "historyImported": {
+  "message": "History imported: $1 videos, $2 channels."
+ },
+ "historyEmpty": {
+  "message": "History is empty: it may be turned off in your YouTube account."
+ },
+ "historyUnreadable": {
+  "message": "Can't read the YouTube History page."
+ },
+ "addedUnknownHint": {
+  "message": "YouTube doesn't provide subscription dates: this sort only orders channels you subscribe to from now on."
+ },
+ "addedOn": {
+  "message": "Subscribed on $1"
+ },
+ "sortLive": {
+  "message": "Live"
+ },
+ "liveNow": {
+  "message": "LIVE"
+ },
+ "upcoming": {
+  "message": "UPCOMING"
+ },
+ "scheduledFor": {
+  "message": "Scheduled: $1"
+ },
+ "noLives": {
+  "message": "No live streams on this channel."
+ },
+ "extUpdated": {
+  "message": "The extension was updated: reload the page to turn it back on."
+ },
+ "reloadPage": {
+  "message": "Reload"
+ },
+ "setCloudBackup": {
+  "message": "Automatic backup to the browser account (recoverable after reinstalling if browser sync is on)"
+ },
+ "cloudStatus": {
+  "message": "Last backup in the account: $1 ($2 groups, $3 channels)."
+ },
+ "noCloudBackup": {
+  "message": "No backup found in the browser account."
+ },
+ "cloudBackupNow": {
+  "message": "Back up to the account now"
+ },
+ "cloudSaved": {
+  "message": "Backup saved to the browser account."
+ },
+ "restoreFromCloud": {
+  "message": "Restore from the account"
+ },
+ "restoreFromFile": {
+  "message": "Restore from a file…"
+ },
+ "restoreConfirm": {
+  "message": "Add the groups and channels from the account backup to your current data? (Nothing is deleted.)"
+ },
+ "restoreFound": {
+  "message": "A backup from $1 was found in your account ($2 groups, $3 channels)."
+ },
+ "restore": {
+  "message": "Restore"
+ },
+ "ignore": {
+  "message": "Ignore"
+ },
+ "restoredOk": {
+  "message": "Restored: $1 group(s), $2 channel(s). Sync with YouTube to refresh pictures and subscriptions."
+ },
+ "backupPrompt": {
+  "message": "Protect your groups: also turn on the automatic copy to a file, recoverable even if the extension is removed."
+ },
+ "enable": {
+  "message": "Turn on"
+ },
+ "later": {
+  "message": "Later"
+ },
+ "topic_sport": {
+  "message": "Sports"
+ },
+ "topic_fitness": {
+  "message": "Fitness"
+ },
+ "topic_gaming": {
+  "message": "Gaming"
+ },
+ "topic_music": {
+  "message": "Music"
+ },
+ "topic_cooking": {
+  "message": "Cooking"
+ },
+ "topic_science": {
+  "message": "Science"
+ },
+ "topic_tech": {
+  "message": "Tech"
+ },
+ "topic_coding": {
+  "message": "Programming"
+ },
+ "topic_travel": {
+  "message": "Travel"
+ },
+ "topic_news": {
+  "message": "News"
+ },
+ "topic_politics": {
+  "message": "Politics"
+ },
+ "topic_history": {
+  "message": "History"
+ },
+ "topic_finance": {
+  "message": "Finance"
+ },
+ "topic_cars": {
+  "message": "Cars"
+ },
+ "topic_movies": {
+  "message": "Movies"
+ },
+ "topic_anime": {
+  "message": "Anime"
+ },
+ "topic_humor": {
+  "message": "Comedy"
+ },
+ "topic_education": {
+  "message": "Education"
+ },
+ "topic_languages": {
+  "message": "Languages"
+ },
+ "topic_nature": {
+  "message": "Nature"
+ },
+ "topic_diy": {
+  "message": "DIY"
+ },
+ "topic_beauty": {
+  "message": "Beauty"
+ },
+ "topic_art": {
+  "message": "Art"
+ },
+ "topic_kids": {
+  "message": "Kids"
+ },
+ "topic_podcast": {
+  "message": "Podcasts"
+ },
+ "topic_asmr": {
+  "message": "ASMR"
+ },
+ "topic_space": {
+  "message": "Space"
+ },
+ "quickFilters": {
+  "message": "Quick filters:"
+ },
+ "noQuickFilters": {
+  "message": "Not enough information about your channels yet."
+ },
+ "improveSearch": {
+  "message": "Improve search"
+ },
+ "improveSearchTip": {
+  "message": "Reads each channel's recent videos to recognize its topics and language"
+ }
+}

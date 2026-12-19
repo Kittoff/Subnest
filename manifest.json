@@ -1,0 +1,71 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShort__",
+  "version": "1.11.0",
+  "description": "__MSG_extDesc__",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "unlimitedStorage"
+  ],
+  "optional_permissions": [
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "__MSG_popupTitle__",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "options_ui": {
+    "page": "manager.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "common.js",
+        "content.js",
+        "sidebar.js",
+        "ux.js"
+      ],
+      "css": [
+        "sidebar.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "manager.html",
+        "icons/*"
+      ],
+      "matches": [
+        "https://www.youtube.com/*"
+      ]
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvHtrMgbfofpbOc6f7wKE23ml5QIVyHeU3JJvxp3ZjWt929ojCPRu9zQIJBpxd1LQh71PVeQH9cudTGt791DWit6esq80uZ6DNASf4xpEXNcDmJYGvGLR1Ct7jdR0ymMs4qCMmrdK4PsMDDYRP1gKo65g2u7T4C/G8q9J3AercPVq+Ce7/JsplH9+gUFLVpd2LLB74G8IGfpF38jkv2EWRRKl6tqgNZlQgd0k025RCqJnyMcPKLLSp25HkDpPvH6cQiHul8Kyl50tuT6IZbfoC3XpvJe0AZrTJQqzMSiRbRYilIUL19JLwNKIicM82FAG0+V3+1fyOGCkxGk57/O+xQIDAQAB"
+}

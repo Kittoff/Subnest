@@ -1,0 +1,1217 @@
+{
+ "extName": {
+  "message": "Subnest – Organizza le tue iscrizioni YouTube"
+ },
+ "extShort": {
+  "message": "Subnest"
+ },
+ "extDesc": {
+  "message": "Organizza le tue iscrizioni YouTube in gruppi, guarda gli ultimi video per gruppo, esporta e importa le iscrizioni."
+ },
+ "popupTitle": {
+  "message": "Subnest"
+ },
+ "mySubsTitle": {
+  "message": "Le mie iscrizioni YouTube"
+ },
+ "import": {
+  "message": "Importa…"
+ },
+ "export": {
+  "message": "Esporta ▾"
+ },
+ "exportJson": {
+  "message": "Backup completo con gruppi (.json)"
+ },
+ "exportCsv": {
+  "message": "Vista attuale, formato Google Takeout (.csv)"
+ },
+ "settingsDiagTip": {
+  "message": "Impostazioni e diagnostica"
+ },
+ "settingsBtn": {
+  "message": "⚙ Impostazioni"
+ },
+ "permBanner": {
+  "message": "L'estensione ha bisogno dell'accesso a youtube.com per leggere le tue iscrizioni."
+ },
+ "allow": {
+  "message": "Consenti"
+ },
+ "createTheGroup": {
+  "message": "Crea il gruppo"
+ },
+ "dragHint": {
+  "message": "Suggerimento: trascina i canali su un gruppo per organizzarli."
+ },
+ "tabLatest": {
+  "message": "Ultimi video"
+ },
+ "tabColumns": {
+  "message": "Colonne"
+ },
+ "searchChannelPh": {
+  "message": "Cerca: nome, argomento (sport, cucina…), lingua (giapponese…)"
+ },
+ "sortTip": {
+  "message": "Ordina"
+ },
+ "sortAdded": {
+  "message": "Iscrizioni più recenti"
+ },
+ "sortGroups": {
+  "message": "Numero di gruppi"
+ },
+ "showGroupsInYt": {
+  "message": "Mostra i miei gruppi in YouTube"
+ },
+ "openManager": {
+  "message": "Apri il gestore"
+ },
+ "syncNow": {
+  "message": "Sincronizza ora"
+ },
+ "popupStats": {
+  "message": "$1 iscrizione/i · $2 gruppo/i · sincronizzato $3"
+ },
+ "notSyncedYet": {
+  "message": "Non ancora sincronizzato con YouTube."
+ },
+ "close": {
+  "message": "Chiudi"
+ },
+ "closeEsc": {
+  "message": "Chiudi (Esc)"
+ },
+ "cancel": {
+  "message": "Annulla"
+ },
+ "delete": {
+  "message": "Elimina"
+ },
+ "save": {
+  "message": "Salva"
+ },
+ "create": {
+  "message": "Crea"
+ },
+ "select": {
+  "message": "Seleziona"
+ },
+ "selectAll": {
+  "message": "seleziona tutto"
+ },
+ "deselectAll": {
+  "message": "Deseleziona tutto"
+ },
+ "loading": {
+  "message": "Caricamento…"
+ },
+ "never": {
+  "message": "mai"
+ },
+ "justNow": {
+  "message": "proprio ora"
+ },
+ "errGeneric": {
+  "message": "errore"
+ },
+ "failedX": {
+  "message": "Non riuscito: $1"
+ },
+ "failedLower": {
+  "message": "non riuscito"
+ },
+ "nViewsFmt": {
+  "message": "$1 visualizzazioni"
+ },
+ "nChannels": {
+  "message": "$1 canale/i"
+ },
+ "nVideos": {
+  "message": "$1 video"
+ },
+ "nNewVideos": {
+  "message": "$1 nuovo/i video"
+ },
+ "nGroups": {
+  "message": "$1 gruppi"
+ },
+ "nMonths": {
+  "message": "$1 mesi"
+ },
+ "oneYear": {
+  "message": "1 anno"
+ },
+ "twoYears": {
+  "message": "2 anni"
+ },
+ "nMin": {
+  "message": "$1 min"
+ },
+ "nHours": {
+  "message": "$1 h"
+ },
+ "all": {
+  "message": "Tutti"
+ },
+ "viewAll": {
+  "message": "Tutte le mie iscrizioni"
+ },
+ "viewNone": {
+  "message": "Senza gruppo"
+ },
+ "viewUnsub": {
+  "message": "Non iscritti"
+ },
+ "viewInactive": {
+  "message": "Canali inattivi"
+ },
+ "viewStats": {
+  "message": "Statistiche"
+ },
+ "statsLine": {
+  "message": "$1 iscrizione/i · $2 gruppo/i · ultima sincronizzazione: $3"
+ },
+ "groupsMini": {
+  "message": "Gruppi"
+ },
+ "myGroups": {
+  "message": "I miei gruppi"
+ },
+ "manageGroups": {
+  "message": "Gestisci gruppi"
+ },
+ "manage": {
+  "message": "Gestisci"
+ },
+ "searchGroup": {
+  "message": "Cerca un gruppo"
+ },
+ "createGroup": {
+  "message": "Crea un gruppo"
+ },
+ "createGroupPlus": {
+  "message": "＋ Crea un gruppo"
+ },
+ "newGroupPh": {
+  "message": "Nuovo gruppo…"
+ },
+ "colGroup": {
+  "message": "Gruppo"
+ },
+ "colChannels": {
+  "message": "Canali"
+ },
+ "tabVideos": {
+  "message": "Video"
+ },
+ "errNoYtTab": {
+  "message": "Impossibile raggiungere la scheda di YouTube. Apri youtube.com, accedi e riprova."
+ },
+ "errNoReply": {
+  "message": "Nessuna risposta dalla scheda di YouTube."
+ },
+ "syncReading": {
+  "message": "Lettura delle tue iscrizioni su YouTube…"
+ },
+ "syncDone": {
+  "message": "$1 iscrizioni sincronizzate"
+ },
+ "syncDelta": {
+  "message": "$1 nuove, $2 in meno"
+ },
+ "ruledN": {
+  "message": "$1 organizzato/i automaticamente."
+ },
+ "syncWithYt": {
+  "message": "Sincronizza con YouTube"
+ },
+ "syncEmpty": {
+  "message": "YouTube non ha restituito alcun canale. Non è stato modificato nulla (YouTube potrebbe aver cambiato la pagina)."
+ },
+ "fileUnreadable": {
+  "message": "File illeggibile: $1"
+ },
+ "importNone": {
+  "message": "Nessun canale YouTube trovato in questo file."
+ },
+ "resolving": {
+  "message": "Ricerca di $1 canale/i su YouTube…"
+ },
+ "importedN": {
+  "message": "$1 canale/i importato/i"
+ },
+ "importedGroups": {
+  "message": "$1 gruppo/i"
+ },
+ "importedLost": {
+  "message": "$1 non trovato/i"
+ },
+ "importMissing": {
+  "message": "$1 non sono tra le tue iscrizioni."
+ },
+ "importAllSubbed": {
+  "message": "Sei già iscritto a tutti."
+ },
+ "subscribeToN": {
+  "message": "Iscriviti a $1 canale/i"
+ },
+ "jobBusy": {
+  "message": "Un'operazione è già in corso."
+ },
+ "confirmSub": {
+  "message": "Vuoi iscriverti a $1 canale/i sul tuo account YouTube?\n\nCi vorranno circa $2 min (un canale ogni 2-3 secondi per non essere bloccati da YouTube). Lascia aperta la scheda di YouTube durante l'operazione."
+ },
+ "confirmUnsub": {
+  "message": "Vuoi annullare l'iscrizione a $1 canale/i sul tuo account YouTube?\n\nCi vorranno circa $2 min (un canale ogni 2-3 secondi per non essere bloccati da YouTube). Lascia aperta la scheda di YouTube durante l'operazione."
+ },
+ "jobLabelSub": {
+  "message": "Iscrizione"
+ },
+ "jobLabelUnsub": {
+  "message": "Annullamento iscrizione"
+ },
+ "jobRunning": {
+  "message": "$1 in corso: $2 / $3"
+ },
+ "jobFails": {
+  "message": "$1 non riuscito/i"
+ },
+ "jobDone": {
+  "message": "$1 completato: $2 riuscito/i"
+ },
+ "jobCancelled": {
+  "message": "$1 annullato dopo $2 / $3."
+ },
+ "jobInterrupted": {
+  "message": "$1 interrotto a $2 / $3 (la scheda di YouTube è stata chiusa?)."
+ },
+ "jobStopped": {
+  "message": "$1 interrotto: $2 ($3 riuscito/i)."
+ },
+ "jobBusyTab": {
+  "message": "Un'operazione è già in corso in questa scheda."
+ },
+ "tooManyFails": {
+  "message": "Troppi errori di fila: YouTube potrebbe limitare le richieste. Riprova più tardi."
+ },
+ "addedToGroup": {
+  "message": "$1 canale/i aggiunto/i a «$2»."
+ },
+ "promptRename": {
+  "message": "Nuovo nome del gruppo:"
+ },
+ "promptNewGroup": {
+  "message": "Nome del nuovo gruppo:"
+ },
+ "confirmDeleteGroup": {
+  "message": "Eliminare il gruppo «$1»? I canali restano tra le tue iscrizioni."
+ },
+ "confirmForget": {
+  "message": "Rimuovere $1 canale/i non iscritto/i dall'elenco e da tutti i gruppi?"
+ },
+ "editGroup": {
+  "message": "Modifica gruppo"
+ },
+ "editGroupHint": {
+  "message": "Modifica (nome, emoji, regole, notifiche…)"
+ },
+ "changeColor": {
+  "message": "Cambia colore"
+ },
+ "moveUp": {
+  "message": "Sposta su"
+ },
+ "moveDown": {
+  "message": "Sposta giù"
+ },
+ "addToGroupMenu": {
+  "message": "Aggiungi al gruppo…"
+ },
+ "newGroupMenu": {
+  "message": "＋ Nuovo gruppo…"
+ },
+ "nSelected": {
+  "message": "$1 selezionato/i"
+ },
+ "removeFromX": {
+  "message": "Rimuovi da «$1»"
+ },
+ "subscribeN": {
+  "message": "Iscriviti ($1)"
+ },
+ "unsubscribeN": {
+  "message": "Annulla iscrizione ($1)"
+ },
+ "forgetN": {
+  "message": "Rimuovi dall'elenco ($1)"
+ },
+ "addToAGroup": {
+  "message": "Aggiungi a un gruppo"
+ },
+ "plusGroup": {
+  "message": "＋ gruppo"
+ },
+ "name": {
+  "message": "Nome"
+ },
+ "color": {
+  "message": "Colore"
+ },
+ "emoji": {
+  "message": "Emoji"
+ },
+ "emojiNone": {
+  "message": "Nessuno (pallino colorato)"
+ },
+ "autoSorting": {
+  "message": "Smistamento automatico"
+ },
+ "rulesHint": {
+  "message": "I nuovi canali il cui nome contiene una di queste parole verranno organizzati qui (alla sincronizzazione e quando ti iscrivi). Un canale rimosso a mano non viene mai reinserito."
+ },
+ "rulesPlaceholder": {
+  "message": "es.: cucina, ricetta, chef"
+ },
+ "rulesVideos": {
+  "message": "Cerca anche nei titoli dei loro ultimi video"
+ },
+ "noNewMatch": {
+  "message": "Nessun nuovo canale corrisponde."
+ },
+ "applyNow": {
+  "message": "Applica ora alle mie iscrizioni"
+ },
+ "notifications": {
+  "message": "Notifiche"
+ },
+ "notifyGroup": {
+  "message": "Avvisami dei nuovi video di questo gruppo (anche quando YouTube è chiuso)"
+ },
+ "shareGroupTip": {
+  "message": "File da inviare a qualcuno: potrà importarlo e iscriversi a tutto il gruppo"
+ },
+ "shareGroup": {
+  "message": "Condividi questo gruppo (.json)"
+ },
+ "deleteGroup": {
+  "message": "Elimina gruppo"
+ },
+ "emptyTitle": {
+  "message": "Ancora nessun canale."
+ },
+ "emptyText": {
+  "message": "Recupera le tue iscrizioni da YouTube (devi aver effettuato l'accesso a YouTube in questo browser) oppure importa un file."
+ },
+ "columnsView": {
+  "message": "Vista a colonne"
+ },
+ "columnsSub": {
+  "message": "una colonna per gruppo"
+ },
+ "noInactive": {
+  "message": "Nessun canale inattivo. 👍"
+ },
+ "runAnalysisHint": {
+  "message": "Avvia l'analisi per trovare i canali che non pubblicano più."
+ },
+ "noMatch": {
+  "message": "Nessun canale corrisponde alla ricerca."
+ },
+ "groupEmpty": {
+  "message": "Questo gruppo è vuoto. Trascinaci dei canali oppure selezionali e usa «Aggiungi al gruppo»."
+ },
+ "nothingHere": {
+  "message": "Niente qui."
+ },
+ "lastVideo": {
+  "message": "Ultimo video $1"
+ },
+ "noVideoPublished": {
+  "message": "Nessun video pubblicato"
+ },
+ "notSubscribedTip": {
+  "message": "Non sei iscritto a questo canale su YouTube"
+ },
+ "notSubscribed": {
+  "message": "non iscritto"
+ },
+ "allowYtFirst": {
+  "message": "Consenti prima l'accesso a youtube.com."
+ },
+ "allowYtBanner": {
+  "message": "Consenti prima l'accesso a youtube.com (banner in alto)."
+ },
+ "noChannelsInView": {
+  "message": "Nessun canale in questa vista."
+ },
+ "nExported": {
+  "message": "$1 canale/i esportato/i."
+ },
+ "analyzing": {
+  "message": "Analisi dell'attività: $1 / $2 canale/i…"
+ },
+ "analysisDone": {
+  "message": "Analisi completata: $1 canale/i senza video da $2 mesi."
+ },
+ "noNewVideoSince": {
+  "message": "Nessun nuovo video da"
+ },
+ "rerunAnalysis": {
+  "message": "Ripeti l'analisi"
+ },
+ "analyzeMyN": {
+  "message": "Analizza le mie $1 iscrizioni"
+ },
+ "analyzedProgress": {
+  "message": "$1 / $2 canali analizzati. Selezionane alcuni, poi «Annulla iscrizione»."
+ },
+ "analyzeHint": {
+  "message": "Legge il feed pubblico di ogni canale (circa 1 secondo ogni 6 canali)."
+ },
+ "tileSubs": {
+  "message": "iscrizioni"
+ },
+ "tileGroups": {
+  "message": "gruppi"
+ },
+ "tileNoGroup": {
+  "message": "canali senza gruppo"
+ },
+ "tileMulti": {
+  "message": "canali in più gruppi"
+ },
+ "colVideos7": {
+  "message": "Video in 7 giorni"
+ },
+ "mostActive": {
+  "message": "Canali più attivi (ultimi 30 giorni)"
+ },
+ "noDataYet": {
+  "message": "Ancora nessun dato."
+ },
+ "statsKnown": {
+  "message": "Video noti per $1 / $2 canale/i. Per contare tutto, avvia l'analisi in «Canali inattivi»."
+ },
+ "createGroupsForColumns": {
+  "message": "Crea dei gruppi per vedere una colonna per gruppo."
+ },
+ "playAll": {
+  "message": "Riproduci tutto"
+ },
+ "playAllBtn": {
+  "message": "▶ Riproduci tutto"
+ },
+ "playAllTip": {
+  "message": "Riproduce di seguito gli ultimi 50 video non visti"
+ },
+ "playUnwatchedTip": {
+  "message": "Riproduci di seguito i video non visti (max 50)"
+ },
+ "markAllSeen": {
+  "message": "✓ Segna tutto come visto"
+ },
+ "markAllSeenN": {
+  "message": "✓ Segna tutto come visto ($1)"
+ },
+ "markSeen": {
+  "message": "Segna come visto"
+ },
+ "markUnseen": {
+  "message": "Segna come non visto"
+ },
+ "seenTag": {
+  "message": "VISTO"
+ },
+ "addToPlaylist": {
+  "message": "Aggiungi a una playlist"
+ },
+ "addToPlaylistBtn": {
+  "message": "＋ Aggiungi a una playlist"
+ },
+ "addUnwatchedTip": {
+  "message": "Aggiungi i video non visti (max 50) a una playlist"
+ },
+ "playlistBtn": {
+  "message": "＋ Playlist"
+ },
+ "loadingVideos": {
+  "message": "Caricamento dei video…"
+ },
+ "allSeen": {
+  "message": "Hai visto tutto. 🎉"
+ },
+ "noRecentVideo": {
+  "message": "Nessun video recente."
+ },
+ "noVideo": {
+  "message": "Nessun video."
+ },
+ "onlyFirstN": {
+  "message": "Vengono considerati solo i primi $1 canali della vista: usa gruppi più piccoli per vedere tutto."
+ },
+ "loadingNofM": {
+  "message": "Caricamento… $1 / $2 canale/i"
+ },
+ "nFailedLoad": {
+  "message": "Non è stato possibile caricare $1 canale/i."
+ },
+ "hideWatched": {
+  "message": "Nascondi visti"
+ },
+ "hideShorts": {
+  "message": "Nascondi Shorts"
+ },
+ "loadingPlaylists": {
+  "message": "Caricamento delle tue playlist…"
+ },
+ "addNTo": {
+  "message": "Aggiungi $1 video a:"
+ },
+ "addTo": {
+  "message": "Aggiungi a:"
+ },
+ "addNVideosTo": {
+  "message": "Aggiungi $1 video a…"
+ },
+ "addToEllipsis": {
+  "message": "Aggiungi a…"
+ },
+ "cantReadPlaylists": {
+  "message": "Impossibile leggere le tue playlist: $1"
+ },
+ "addedCheck": {
+  "message": "✓ aggiunto"
+ },
+ "alreadyIn": {
+  "message": "già presente"
+ },
+ "watchLater": {
+  "message": "Guarda più tardi"
+ },
+ "settingsTitle": {
+  "message": "Impostazioni"
+ },
+ "setSidebar": {
+  "message": "Mostra «I miei gruppi» nella barra laterale di YouTube"
+ },
+ "setOwnerButton": {
+  "message": "Pulsante «Organizza» accanto al pulsante Iscriviti"
+ },
+ "setPrompt": {
+  "message": "Proponi di organizzare un canale quando mi iscrivo"
+ },
+ "setAutoSync": {
+  "message": "Sincronizza automaticamente le mie iscrizioni una volta al giorno"
+ },
+ "setHideShorts": {
+  "message": "Nascondi gli Shorts negli elenchi di video"
+ },
+ "setHideWatched": {
+  "message": "Nascondi i video già visti"
+ },
+ "setSubsFilter": {
+  "message": "Filtri per gruppo nella pagina Iscrizioni di YouTube"
+ },
+ "setShortcuts": {
+  "message": "Scorciatoie da tastiera in YouTube (Alt+G, 1-9, ←/→, P, M)"
+ },
+ "setHoverCard": {
+  "message": "Scheda del canale al passaggio del mouse su nome o avatar (con Iscriviti e Organizza)"
+ },
+ "themeLabel": {
+  "message": "Tema della pagina di gestione:"
+ },
+ "themeYt": {
+  "message": "come YouTube"
+ },
+ "themeLight": {
+  "message": "chiaro"
+ },
+ "themeDark": {
+  "message": "scuro"
+ },
+ "notifyEvery": {
+  "message": "Controlla i nuovi video per le notifiche ogni"
+ },
+ "notifyHint": {
+  "message": "Attiva le notifiche gruppo per gruppo (✎ accanto al gruppo)."
+ },
+ "backupDevices": {
+  "message": "Backup e dispositivi"
+ },
+ "setSyncGroups": {
+  "message": "Sincronizza i miei gruppi tra i miei dispositivi (tramite l'account di questo browser)"
+ },
+ "syncGroupsHint": {
+  "message": "Chrome ↔ Chrome o Firefox ↔ Firefox, con la sincronizzazione del browser attiva. Una volta attivata, i gruppi modificati più di recente su un dispositivo sostituiscono quelli degli altri."
+ },
+ "downloadsDenied": {
+  "message": "Autorizzazione ai download negata."
+ },
+ "setAutoBackup": {
+  "message": "Copia automatica in un file (Download/Subnest) quando i gruppi cambiano"
+ },
+ "backupSaved": {
+  "message": "Backup salvato in Download/Subnest."
+ },
+ "backupNow": {
+  "message": "Esegui backup ora"
+ },
+ "checkDone": {
+  "message": "Controllo eseguito."
+ },
+ "checkNotifNow": {
+  "message": "Controlla le notifiche ora"
+ },
+ "nSortedAuto": {
+  "message": "$1 canale/i organizzato/i automaticamente."
+ },
+ "nothingToSort": {
+  "message": "Nessun canale da organizzare (o nessuna regola definita)."
+ },
+ "applyAllRules": {
+  "message": "Applica tutte le regole"
+ },
+ "diagnostic": {
+  "message": "Diagnostica"
+ },
+ "diagHint": {
+  "message": "Se qualcosa non funziona, avvia il test, poi copia il report e invialo."
+ },
+ "testYt": {
+  "message": "Verifica la connessione a YouTube"
+ },
+ "copyReport": {
+  "message": "Copia report"
+ },
+ "clearLog": {
+  "message": "Cancella registro"
+ },
+ "testRunning": {
+  "message": "Test in corso… (potrebbe aprirsi una scheda di YouTube in background)"
+ },
+ "reportCopied": {
+  "message": "Report copiato negli appunti."
+ },
+ "selectAndCopy": {
+  "message": "Seleziona e copia il report (Ctrl+C)."
+ },
+ "groupTip": {
+  "message": "$1 · $2"
+ },
+ "organize": {
+  "message": "Organizza"
+ },
+ "organizeX": {
+  "message": "Organizza $1"
+ },
+ "organizeXTip": {
+  "message": "Organizza «$1» nei gruppi"
+ },
+ "thisChannel": {
+  "message": "questo canale"
+ },
+ "inGroupsTip": {
+  "message": "Organizzato in: $1"
+ },
+ "organizeThisTip": {
+  "message": "Organizza questo canale nei gruppi"
+ },
+ "shortcutsHint": {
+  "message": "Scorciatoie: Alt+G apri/chiudi · 1-9 o ←/→ cambia gruppo · P riproduci tutto · M segna tutto come visto · Esc chiudi"
+ },
+ "groupEmptyYt": {
+  "message": "Questo gruppo è vuoto. Apri un canale o un video, poi usa «Organizza»."
+ },
+ "organizeIn": {
+  "message": "Organizza in…"
+ },
+ "subscribedOrganize": {
+  "message": "Iscritto! Organizza in…"
+ },
+ "addedByRule": {
+  "message": "Aggiunto da una regola automatica"
+ },
+ "autoTag": {
+  "message": "auto"
+ },
+ "cantLoadChannel": {
+  "message": "Impossibile caricare questo canale."
+ },
+ "sortRecent": {
+  "message": "Recenti"
+ },
+ "sortPopular": {
+  "message": "Popolari"
+ },
+ "sortOldest": {
+  "message": "Meno recenti"
+ },
+ "sortUnavailable": {
+  "message": "Ordinamento non disponibile per questo canale."
+ },
+ "videosUnavailable": {
+  "message": "Video non disponibili."
+ },
+ "approxRanking": {
+  "message": "Classifica approssimativa (solo video recenti)."
+ },
+ "confirmUnsubBtn": {
+  "message": "Conferma annullamento"
+ },
+ "unsubscribing": {
+  "message": "Annullamento…"
+ },
+ "subscribing": {
+  "message": "Iscrizione…"
+ },
+ "autoOrganizedIn": {
+  "message": "Organizzato automaticamente in: $1"
+ },
+ "failedRetry": {
+  "message": "Non riuscito — riprova"
+ },
+ "subscribed": {
+  "message": "Iscritto ✓"
+ },
+ "subscribe": {
+  "message": "Iscriviti"
+ },
+ "groupsLabel": {
+  "message": "Gruppi:"
+ },
+ "removeFromThisGroup": {
+  "message": "Rimuovi da questo gruppo"
+ },
+ "addToThisGroup": {
+  "message": "Aggiungi a questo gruppo"
+ },
+ "viewChannel": {
+  "message": "Vedi canale"
+ },
+ "ytReplied": {
+  "message": "YouTube ha risposto $1"
+ },
+ "ytError": {
+  "message": "Errore YouTube $1"
+ },
+ "notLoggedIn": {
+  "message": "Non hai effettuato l'accesso a YouTube in questo browser."
+ },
+ "cantReadSubsPage": {
+  "message": "Impossibile leggere la pagina delle iscrizioni (YouTube potrebbe essere cambiato)."
+ },
+ "nothingToAdd": {
+  "message": "Niente da aggiungere."
+ },
+ "ytRefused": {
+  "message": "YouTube ha rifiutato: $1"
+ },
+ "videosTabUnreadable": {
+  "message": "Scheda Video illeggibile"
+ },
+ "notifMany": {
+  "message": "$1: $2 nuovi video"
+ },
+ "notifOne": {
+  "message": "$1: $2"
+ },
+ "newTag": {
+  "message": "NUOVO"
+ },
+ "focusMode": {
+  "message": "Modalità concentrazione"
+ },
+ "focusTitle": {
+  "message": "Modalità concentrazione"
+ },
+ "focusOn": {
+  "message": "Attiva la modalità concentrazione"
+ },
+ "focusHome": {
+  "message": "Sostituisci la home (consigli) con la pagina Iscrizioni"
+ },
+ "focusRelated": {
+  "message": "Nascondi i suggerimenti accanto ai video"
+ },
+ "focusEndscreen": {
+  "message": "Nascondi le miniature di fine video"
+ },
+ "focusShorts": {
+  "message": "Nascondi gli Shorts ovunque"
+ },
+ "focusComments": {
+  "message": "Nascondi i commenti"
+ },
+ "shortsAsVideo": {
+  "message": "Apri gli Shorts nel lettore normale"
+ },
+ "muteTitle": {
+  "message": "Nascondi ovunque"
+ },
+ "muteHint": {
+  "message": "Queste parole e questi canali spariscono dalla home, dalla ricerca e dai suggerimenti. Per nascondere un canale, usa «🚫 Nascondi» nella sua scheda."
+ },
+ "mutePlaceholder": {
+  "message": "Parole chiave da nascondere, separate da virgole"
+ },
+ "unmute": {
+  "message": "Non nascondere più"
+ },
+ "noMutedChannels": {
+  "message": "Nessun canale nascosto."
+ },
+ "muteChannel": {
+  "message": "Nascondi"
+ },
+ "muteChannelTip": {
+  "message": "Nascondi questo canale ovunque (home, ricerca, suggerimenti)"
+ },
+ "playbackTitle": {
+  "message": "Riproduzione"
+ },
+ "speedPerChannel": {
+  "message": "Memorizza la velocità di riproduzione di ogni canale"
+ },
+ "trackProgress": {
+  "message": "Ricorda i video iniziati (elenco «In corso») e l'ultima volta che ho guardato ogni canale"
+ },
+ "clearSpeeds": {
+  "message": "Dimentica le velocità memorizzate"
+ },
+ "speedsCleared": {
+  "message": "Velocità dimenticate."
+ },
+ "clearHistory": {
+  "message": "Cancella cronologia (in corso e ultime visioni)"
+ },
+ "clearHistoryConfirm": {
+  "message": "Cancellare l'elenco «In corso» e le date di ultima visione dei canali?"
+ },
+ "historyCleared": {
+  "message": "Cronologia cancellata."
+ },
+ "speedSaved": {
+  "message": "Velocità $1 memorizzata per $2"
+ },
+ "speedReset": {
+  "message": "Velocità normale per $1"
+ },
+ "speedApplied": {
+  "message": "Velocità $1 ($2)"
+ },
+ "inProgress": {
+  "message": "In corso"
+ },
+ "inProgressTip": {
+  "message": "Video iniziati e non finiti"
+ },
+ "noProgress": {
+  "message": "Nessun video in corso."
+ },
+ "remaining": {
+  "message": "mancano $1"
+ },
+ "resumeAt": {
+  "message": "interrotto a $1 / $2"
+ },
+ "removeFromProgress": {
+  "message": "Rimuovi dall'elenco"
+ },
+ "clearProgress": {
+  "message": "Svuota l'elenco"
+ },
+ "clearProgressConfirm": {
+  "message": "Svuotare l'elenco dei video in corso?"
+ },
+ "durAll": {
+  "message": "Qualsiasi durata"
+ },
+ "durShort": {
+  "message": "< 10 min"
+ },
+ "durMid": {
+  "message": "10 – 30 min"
+ },
+ "durLong": {
+  "message": "> 30 min"
+ },
+ "iHave": {
+  "message": "Ho"
+ },
+ "minutes": {
+  "message": "min"
+ },
+ "budgetPlay": {
+  "message": "$1 video · $2"
+ },
+ "budgetNone": {
+  "message": "Nessun video non visto rientra in questo tempo."
+ },
+ "durLoading": {
+  "message": "Lettura delle durate…"
+ },
+ "undoUnsub": {
+  "message": "Iscriviti di nuovo a questi $1 canale/i"
+ },
+ "undoUnsubHint": {
+  "message": "Ultimo annullamento di massa: $1"
+ },
+ "watchedAgo": {
+  "message": "Guardato $1"
+ },
+ "neverWatched": {
+  "message": "Mai guardato"
+ },
+ "perMonth": {
+  "message": "$1 video/mese"
+ },
+ "trackingSince": {
+  "message": "«Guardato» è registrato dal $1"
+ },
+ "quickSelect": {
+  "message": "Selezione rapida…"
+ },
+ "qsVisible": {
+  "message": "Tutti i canali mostrati"
+ },
+ "qsInvert": {
+  "message": "Inverti selezione"
+ },
+ "qsNever": {
+  "message": "Mai guardati"
+ },
+ "qsNotWatched6": {
+  "message": "Non guardati da 6 mesi"
+ },
+ "qsInactive6": {
+  "message": "Nessun nuovo video da 6 mesi"
+ },
+ "qsExcept": {
+  "message": "Tutto tranne alcuni gruppi…"
+ },
+ "qsNone": {
+  "message": "Niente"
+ },
+ "qsExceptTitle": {
+  "message": "Tutto tranne questi gruppi"
+ },
+ "qsExceptHint": {
+  "message": "Verranno selezionati i canali mostrati, tranne quelli dei gruppi spuntati."
+ },
+ "sortLastWatched": {
+  "message": "Guardati meno di recente"
+ },
+ "sortLastVideo": {
+  "message": "Ultimo video più vecchio"
+ },
+ "sortFrequency": {
+  "message": "Pubblicano più spesso"
+ },
+ "watchFilterTip": {
+  "message": "Filtra in base all'ultima volta che hai guardato il canale"
+ },
+ "wfAny": {
+  "message": "Guardati: tutti"
+ },
+ "wfNever": {
+  "message": "Mai guardati"
+ },
+ "wf1": {
+  "message": "Non guardati da 1 mese"
+ },
+ "wf3": {
+  "message": "Non guardati da 3 mesi"
+ },
+ "wf6": {
+  "message": "Non guardati da 6 mesi"
+ },
+ "wf12": {
+  "message": "Non guardati da 1 anno"
+ },
+ "importHistory": {
+  "message": "Importa la mia cronologia YouTube"
+ },
+ "importHistoryHint": {
+  "message": "Senza di esso, l'estensione conosce solo ciò che hai guardato dal $1: quasi tutto sembra «mai guardato»."
+ },
+ "historyImporting": {
+  "message": "Lettura della cronologia YouTube… (potrebbe volerci un minuto)"
+ },
+ "historyImported": {
+  "message": "Cronologia importata: $1 video, $2 canali."
+ },
+ "historyEmpty": {
+  "message": "Cronologia vuota: potrebbe essere disattivata nel tuo account YouTube."
+ },
+ "historyUnreadable": {
+  "message": "Impossibile leggere la pagina Cronologia di YouTube."
+ },
+ "addedUnknownHint": {
+  "message": "YouTube non fornisce la data di iscrizione: questo ordinamento classifica solo i canali a cui ti iscrivi da ora in poi."
+ },
+ "addedOn": {
+  "message": "Iscritto il $1"
+ },
+ "sortLive": {
+  "message": "Live"
+ },
+ "liveNow": {
+  "message": "IN DIRETTA"
+ },
+ "upcoming": {
+  "message": "IN PROGRAMMA"
+ },
+ "scheduledFor": {
+  "message": "Previsto: $1"
+ },
+ "noLives": {
+  "message": "Nessuna diretta su questo canale."
+ },
+ "extUpdated": {
+  "message": "L'estensione è stata aggiornata: ricarica la pagina per riattivarla."
+ },
+ "reloadPage": {
+  "message": "Ricarica"
+ },
+ "setCloudBackup": {
+  "message": "Backup automatico nell'account del browser (recuperabile dopo una reinstallazione se la sincronizzazione del browser è attiva)"
+ },
+ "cloudStatus": {
+  "message": "Ultimo backup nell'account: $1 ($2 gruppi, $3 canali)."
+ },
+ "noCloudBackup": {
+  "message": "Nessun backup trovato nell'account del browser."
+ },
+ "cloudBackupNow": {
+  "message": "Esegui ora il backup nell'account"
+ },
+ "cloudSaved": {
+  "message": "Backup salvato nell'account del browser."
+ },
+ "restoreFromCloud": {
+  "message": "Ripristina dall'account"
+ },
+ "restoreFromFile": {
+  "message": "Ripristina da un file…"
+ },
+ "restoreConfirm": {
+  "message": "Aggiungere ai dati attuali i gruppi e i canali del backup dell'account? (Non viene eliminato nulla.)"
+ },
+ "restoreFound": {
+  "message": "Nel tuo account è stato trovato un backup del $1 ($2 gruppi, $3 canali)."
+ },
+ "restore": {
+  "message": "Ripristina"
+ },
+ "ignore": {
+  "message": "Ignora"
+ },
+ "restoredOk": {
+  "message": "Ripristinato: $1 gruppo/i, $2 canale/i. Sincronizza con YouTube per aggiornare immagini e iscrizioni."
+ },
+ "backupPrompt": {
+  "message": "Proteggi i tuoi gruppi: attiva anche la copia automatica in un file, recuperabile anche se l'estensione viene rimossa."
+ },
+ "enable": {
+  "message": "Attiva"
+ },
+ "later": {
+  "message": "Più tardi"
+ },
+ "topic_sport": {
+  "message": "Sport"
+ },
+ "topic_fitness": {
+  "message": "Fitness"
+ },
+ "topic_gaming": {
+  "message": "Videogiochi"
+ },
+ "topic_music": {
+  "message": "Musica"
+ },
+ "topic_cooking": {
+  "message": "Cucina"
+ },
+ "topic_science": {
+  "message": "Scienza"
+ },
+ "topic_tech": {
+  "message": "Tecnologia"
+ },
+ "topic_coding": {
+  "message": "Programmazione"
+ },
+ "topic_travel": {
+  "message": "Viaggi"
+ },
+ "topic_news": {
+  "message": "Notizie"
+ },
+ "topic_politics": {
+  "message": "Politica"
+ },
+ "topic_history": {
+  "message": "Storia"
+ },
+ "topic_finance": {
+  "message": "Finanza"
+ },
+ "topic_cars": {
+  "message": "Motori"
+ },
+ "topic_movies": {
+  "message": "Cinema"
+ },
+ "topic_anime": {
+  "message": "Anime"
+ },
+ "topic_humor": {
+  "message": "Comicità"
+ },
+ "topic_education": {
+  "message": "Istruzione"
+ },
+ "topic_languages": {
+  "message": "Lingue"
+ },
+ "topic_nature": {
+  "message": "Natura"
+ },
+ "topic_diy": {
+  "message": "Fai da te"
+ },
+ "topic_beauty": {
+  "message": "Bellezza"
+ },
+ "topic_art": {
+  "message": "Arte"
+ },
+ "topic_kids": {
+  "message": "Bambini"
+ },
+ "topic_podcast": {
+  "message": "Podcast"
+ },
+ "topic_asmr": {
+  "message": "ASMR"
+ },
+ "topic_space": {
+  "message": "Spazio"
+ },
+ "quickFilters": {
+  "message": "Filtri rapidi:"
+ },
+ "noQuickFilters": {
+  "message": "Non ci sono ancora abbastanza informazioni sui tuoi canali."
+ },
+ "improveSearch": {
+  "message": "Migliora la ricerca"
+ },
+ "improveSearchTip": {
+  "message": "Legge i video recenti di ogni canale per riconoscerne argomenti e lingua"
+ }
+}

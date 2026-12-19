@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root { color-scheme: light; --bg: #ffffff; --text: #0f0f0f; --muted: #606060; --line: rgba(0,0,0,.15); }
+    :root[data-theme="dark"] { color-scheme: dark; --bg: #212121; --text: #f1f1f1; --muted: #aaaaaa; --line: rgba(255,255,255,.2); }
+    @media (prefers-color-scheme: dark) {
+      :root[data-theme="auto"] { color-scheme: dark; --bg: #212121; --text: #f1f1f1; --muted: #aaaaaa; --line: rgba(255,255,255,.2); }
+    }
+    body { background: var(--bg); color: var(--text); margin: 0; width: 280px; font: 14px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 14px; }
+    h1 { font-size: 15px; margin: 0 0 4px; display: flex; align-items: center; gap: 8px; }
+    p { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+    button { width: 100%; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: transparent; cursor: pointer; margin-top: 6px; color: inherit; }
+    button.primary { background: #e52d27; border-color: #e52d27; color: #fff; }
+    button:hover { filter: brightness(1.1); }
+  </style>
+</head>
+<body>
+  <h1><img src="icons/icon32.png" width="20" height="20" alt=""><span data-i18n="popupTitle">Abonnements YouTube</span></h1>
+  <p id="info">…</p>
+  <label style="display:flex;gap:8px;align-items:center;margin-bottom:6px;cursor:pointer"><input type="checkbox" id="focus"> <span data-i18n="focusMode">Mode concentration</span></label>
+  <label style="display:flex;gap:8px;align-items:center;margin-bottom:8px;cursor:pointer"><input type="checkbox" id="sidebar"> <span data-i18n="showGroupsInYt">Afficher mes groupes dans YouTube</span></label>
+  <button id="open" class="primary" data-i18n="openManager">Ouvrir le gestionnaire</button>
+  <button id="sync" data-i18n="syncNow">Synchroniser maintenant</button>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

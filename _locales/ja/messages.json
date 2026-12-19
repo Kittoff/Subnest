@@ -1,0 +1,1217 @@
+{
+ "extName": {
+  "message": "Subnest – YouTube 登録チャンネルを整理"
+ },
+ "extShort": {
+  "message": "Subnest"
+ },
+ "extDesc": {
+  "message": "YouTube の登録チャンネルをグループに整理し、グループごとの最新動画を表示。登録チャンネルのエクスポートとインポートもできます。"
+ },
+ "popupTitle": {
+  "message": "Subnest"
+ },
+ "mySubsTitle": {
+  "message": "私の YouTube 登録チャンネル"
+ },
+ "import": {
+  "message": "インポート…"
+ },
+ "export": {
+  "message": "エクスポート ▾"
+ },
+ "exportJson": {
+  "message": "グループ付きの完全バックアップ (.json)"
+ },
+ "exportCsv": {
+  "message": "現在の表示、Google Takeout 形式 (.csv)"
+ },
+ "settingsDiagTip": {
+  "message": "設定と診断"
+ },
+ "settingsBtn": {
+  "message": "⚙ 設定"
+ },
+ "permBanner": {
+  "message": "登録チャンネルを読み込むには youtube.com へのアクセスが必要です。"
+ },
+ "allow": {
+  "message": "許可"
+ },
+ "createTheGroup": {
+  "message": "グループを作成"
+ },
+ "dragHint": {
+  "message": "ヒント: チャンネルをグループにドラッグすると整理できます。"
+ },
+ "tabLatest": {
+  "message": "最新の動画"
+ },
+ "tabColumns": {
+  "message": "列"
+ },
+ "searchChannelPh": {
+  "message": "検索: 名前・トピック（スポーツ、料理…）・言語（日本語…）"
+ },
+ "sortTip": {
+  "message": "並べ替え"
+ },
+ "sortAdded": {
+  "message": "最近登録した順"
+ },
+ "sortGroups": {
+  "message": "グループ数"
+ },
+ "showGroupsInYt": {
+  "message": "YouTube にグループを表示"
+ },
+ "openManager": {
+  "message": "管理画面を開く"
+ },
+ "syncNow": {
+  "message": "今すぐ同期"
+ },
+ "popupStats": {
+  "message": "登録 $1 件 · グループ $2 件 · 同期 $3"
+ },
+ "notSyncedYet": {
+  "message": "まだ YouTube と同期していません。"
+ },
+ "close": {
+  "message": "閉じる"
+ },
+ "closeEsc": {
+  "message": "閉じる (Esc)"
+ },
+ "cancel": {
+  "message": "キャンセル"
+ },
+ "delete": {
+  "message": "削除"
+ },
+ "save": {
+  "message": "保存"
+ },
+ "create": {
+  "message": "作成"
+ },
+ "select": {
+  "message": "選択"
+ },
+ "selectAll": {
+  "message": "すべて選択"
+ },
+ "deselectAll": {
+  "message": "選択を解除"
+ },
+ "loading": {
+  "message": "読み込み中…"
+ },
+ "never": {
+  "message": "未実施"
+ },
+ "justNow": {
+  "message": "たった今"
+ },
+ "errGeneric": {
+  "message": "エラー"
+ },
+ "failedX": {
+  "message": "失敗: $1"
+ },
+ "failedLower": {
+  "message": "失敗"
+ },
+ "nViewsFmt": {
+  "message": "$1 回視聴"
+ },
+ "nChannels": {
+  "message": "$1 チャンネル"
+ },
+ "nVideos": {
+  "message": "動画 $1 本"
+ },
+ "nNewVideos": {
+  "message": "新着動画 $1 本"
+ },
+ "nGroups": {
+  "message": "$1 グループ"
+ },
+ "nMonths": {
+  "message": "$1 か月"
+ },
+ "oneYear": {
+  "message": "1 年"
+ },
+ "twoYears": {
+  "message": "2 年"
+ },
+ "nMin": {
+  "message": "$1 分"
+ },
+ "nHours": {
+  "message": "$1 時間"
+ },
+ "all": {
+  "message": "すべて"
+ },
+ "viewAll": {
+  "message": "すべての登録チャンネル"
+ },
+ "viewNone": {
+  "message": "グループなし"
+ },
+ "viewUnsub": {
+  "message": "未登録"
+ },
+ "viewInactive": {
+  "message": "更新のないチャンネル"
+ },
+ "viewStats": {
+  "message": "統計"
+ },
+ "statsLine": {
+  "message": "登録 $1 件 · グループ $2 件 · 最終同期: $3"
+ },
+ "groupsMini": {
+  "message": "グループ"
+ },
+ "myGroups": {
+  "message": "マイグループ"
+ },
+ "manageGroups": {
+  "message": "グループを管理"
+ },
+ "manage": {
+  "message": "管理"
+ },
+ "searchGroup": {
+  "message": "グループを検索"
+ },
+ "createGroup": {
+  "message": "グループを作成"
+ },
+ "createGroupPlus": {
+  "message": "＋ グループを作成"
+ },
+ "newGroupPh": {
+  "message": "新しいグループ…"
+ },
+ "colGroup": {
+  "message": "グループ"
+ },
+ "colChannels": {
+  "message": "チャンネル"
+ },
+ "tabVideos": {
+  "message": "動画"
+ },
+ "errNoYtTab": {
+  "message": "YouTube のタブに接続できません。youtube.com を開いてログインし、もう一度お試しください。"
+ },
+ "errNoReply": {
+  "message": "YouTube のタブから応答がありません。"
+ },
+ "syncReading": {
+  "message": "YouTube の登録チャンネルを読み込み中…"
+ },
+ "syncDone": {
+  "message": "$1 件の登録チャンネルを同期しました"
+ },
+ "syncDelta": {
+  "message": "新規 $1 件、削除 $2 件"
+ },
+ "ruledN": {
+  "message": "$1 件を自動で整理しました。"
+ },
+ "syncWithYt": {
+  "message": "YouTube と同期"
+ },
+ "syncEmpty": {
+  "message": "YouTube からチャンネルが返されませんでした。何も変更していません（YouTube のページが変わった可能性があります）。"
+ },
+ "fileUnreadable": {
+  "message": "ファイルを読み込めません: $1"
+ },
+ "importNone": {
+  "message": "このファイルに YouTube チャンネルが見つかりません。"
+ },
+ "resolving": {
+  "message": "YouTube で $1 チャンネルを検索中…"
+ },
+ "importedN": {
+  "message": "$1 チャンネルをインポートしました"
+ },
+ "importedGroups": {
+  "message": "グループ $1 件"
+ },
+ "importedLost": {
+  "message": "$1 件が見つかりません"
+ },
+ "importMissing": {
+  "message": "$1 件はまだ登録していません。"
+ },
+ "importAllSubbed": {
+  "message": "すべて登録済みです。"
+ },
+ "subscribeToN": {
+  "message": "$1 チャンネルを登録"
+ },
+ "jobBusy": {
+  "message": "別の処理を実行中です。"
+ },
+ "confirmSub": {
+  "message": "YouTube アカウントで $1 チャンネルを登録しますか？\n\n約 $2 分かかります（YouTube にブロックされないよう、2〜3 秒ごとに 1 件ずつ処理します）。処理中は YouTube のタブを開いたままにしてください。"
+ },
+ "confirmUnsub": {
+  "message": "YouTube アカウントで $1 チャンネルの登録を解除しますか？\n\n約 $2 分かかります（YouTube にブロックされないよう、2〜3 秒ごとに 1 件ずつ処理します）。処理中は YouTube のタブを開いたままにしてください。"
+ },
+ "jobLabelSub": {
+  "message": "登録"
+ },
+ "jobLabelUnsub": {
+  "message": "登録解除"
+ },
+ "jobRunning": {
+  "message": "$1 を処理中: $2 / $3"
+ },
+ "jobFails": {
+  "message": "失敗 $1 件"
+ },
+ "jobDone": {
+  "message": "$1 完了: 成功 $2 件"
+ },
+ "jobCancelled": {
+  "message": "$1 を $2 / $3 件で中止しました。"
+ },
+ "jobInterrupted": {
+  "message": "$1 は $2 / $3 件で中断されました（YouTube のタブが閉じられた可能性があります）。"
+ },
+ "jobStopped": {
+  "message": "$1 を停止しました: $2（成功 $3 件）。"
+ },
+ "jobBusyTab": {
+  "message": "このタブで別の処理を実行中です。"
+ },
+ "tooManyFails": {
+  "message": "連続して失敗しました。YouTube がリクエストを制限している可能性があります。しばらくしてから再試行してください。"
+ },
+ "addedToGroup": {
+  "message": "「$2」に $1 チャンネルを追加しました。"
+ },
+ "promptRename": {
+  "message": "新しいグループ名:"
+ },
+ "promptNewGroup": {
+  "message": "新しいグループの名前:"
+ },
+ "confirmDeleteGroup": {
+  "message": "グループ「$1」を削除しますか？チャンネルの登録はそのまま残ります。"
+ },
+ "confirmForget": {
+  "message": "未登録の $1 チャンネルをリストとすべてのグループから削除しますか？"
+ },
+ "editGroup": {
+  "message": "グループを編集"
+ },
+ "editGroupHint": {
+  "message": "編集（名前・絵文字・ルール・通知など）"
+ },
+ "changeColor": {
+  "message": "色を変更"
+ },
+ "moveUp": {
+  "message": "上へ"
+ },
+ "moveDown": {
+  "message": "下へ"
+ },
+ "addToGroupMenu": {
+  "message": "グループに追加…"
+ },
+ "newGroupMenu": {
+  "message": "＋ 新しいグループ…"
+ },
+ "nSelected": {
+  "message": "$1 件を選択中"
+ },
+ "removeFromX": {
+  "message": "「$1」から外す"
+ },
+ "subscribeN": {
+  "message": "登録 ($1)"
+ },
+ "unsubscribeN": {
+  "message": "登録解除 ($1)"
+ },
+ "forgetN": {
+  "message": "リストから削除 ($1)"
+ },
+ "addToAGroup": {
+  "message": "グループに追加"
+ },
+ "plusGroup": {
+  "message": "＋ グループ"
+ },
+ "name": {
+  "message": "名前"
+ },
+ "color": {
+  "message": "色"
+ },
+ "emoji": {
+  "message": "絵文字"
+ },
+ "emojiNone": {
+  "message": "なし（色の丸）"
+ },
+ "autoSorting": {
+  "message": "自動振り分け"
+ },
+ "rulesHint": {
+  "message": "名前にこれらの語を含む新しいチャンネルは、同期時や登録時にここへ振り分けられます。手動で外したチャンネルが戻されることはありません。"
+ },
+ "rulesPlaceholder": {
+  "message": "例: 料理, レシピ, シェフ"
+ },
+ "rulesVideos": {
+  "message": "最新動画のタイトルも検索する"
+ },
+ "noNewMatch": {
+  "message": "一致する新しいチャンネルはありません。"
+ },
+ "applyNow": {
+  "message": "今すぐ登録チャンネルに適用"
+ },
+ "notifications": {
+  "message": "通知"
+ },
+ "notifyGroup": {
+  "message": "このグループの新着動画を通知する（YouTube を閉じていても）"
+ },
+ "shareGroupTip": {
+  "message": "誰かに送るためのファイル: インポートするとグループ全体を登録できます"
+ },
+ "shareGroup": {
+  "message": "このグループを共有 (.json)"
+ },
+ "deleteGroup": {
+  "message": "グループを削除"
+ },
+ "emptyTitle": {
+  "message": "まだチャンネルがありません。"
+ },
+ "emptyText": {
+  "message": "YouTube から登録チャンネルを取得するか（このブラウザで YouTube にログインしている必要があります）、ファイルをインポートしてください。"
+ },
+ "columnsView": {
+  "message": "列表示"
+ },
+ "columnsSub": {
+  "message": "グループごとに 1 列"
+ },
+ "noInactive": {
+  "message": "更新のないチャンネルはありません。👍"
+ },
+ "runAnalysisHint": {
+  "message": "分析を実行すると、投稿が止まったチャンネルを探せます。"
+ },
+ "noMatch": {
+  "message": "検索に一致するチャンネルはありません。"
+ },
+ "groupEmpty": {
+  "message": "このグループは空です。チャンネルをドラッグするか、選択して「グループに追加」を使ってください。"
+ },
+ "nothingHere": {
+  "message": "何もありません。"
+ },
+ "lastVideo": {
+  "message": "最新の動画: $1"
+ },
+ "noVideoPublished": {
+  "message": "動画はまだありません"
+ },
+ "notSubscribedTip": {
+  "message": "YouTube でこのチャンネルを登録していません"
+ },
+ "notSubscribed": {
+  "message": "未登録"
+ },
+ "allowYtFirst": {
+  "message": "先に youtube.com へのアクセスを許可してください。"
+ },
+ "allowYtBanner": {
+  "message": "先に youtube.com へのアクセスを許可してください（上部のバナー）。"
+ },
+ "noChannelsInView": {
+  "message": "この表示にチャンネルはありません。"
+ },
+ "nExported": {
+  "message": "$1 チャンネルをエクスポートしました。"
+ },
+ "analyzing": {
+  "message": "アクティビティを分析中: $1 / $2 チャンネル…"
+ },
+ "analysisDone": {
+  "message": "分析完了: $2 か月以上動画がないチャンネルが $1 件あります。"
+ },
+ "noNewVideoSince": {
+  "message": "新しい動画がない期間:"
+ },
+ "rerunAnalysis": {
+  "message": "再分析"
+ },
+ "analyzeMyN": {
+  "message": "登録チャンネル $1 件を分析"
+ },
+ "analyzedProgress": {
+  "message": "$1 / $2 チャンネルを分析済み。選択して「登録解除」を押してください。"
+ },
+ "analyzeHint": {
+  "message": "各チャンネルの公開フィードを読み込みます（6 チャンネルあたり約 1 秒）。"
+ },
+ "tileSubs": {
+  "message": "登録チャンネル"
+ },
+ "tileGroups": {
+  "message": "グループ"
+ },
+ "tileNoGroup": {
+  "message": "グループなしのチャンネル"
+ },
+ "tileMulti": {
+  "message": "複数グループのチャンネル"
+ },
+ "colVideos7": {
+  "message": "7 日間の動画"
+ },
+ "mostActive": {
+  "message": "最もアクティブなチャンネル（過去 30 日）"
+ },
+ "noDataYet": {
+  "message": "まだデータがありません。"
+ },
+ "statsKnown": {
+  "message": "$1 / $2 チャンネルの動画を把握済み。すべて数えるには「更新のないチャンネル」で分析を実行してください。"
+ },
+ "createGroupsForColumns": {
+  "message": "グループを作成すると、グループごとの列が表示されます。"
+ },
+ "playAll": {
+  "message": "すべて再生"
+ },
+ "playAllBtn": {
+  "message": "▶ すべて再生"
+ },
+ "playAllTip": {
+  "message": "未視聴の最新 50 本を連続再生"
+ },
+ "playUnwatchedTip": {
+  "message": "未視聴の動画を連続再生（最大 50 本）"
+ },
+ "markAllSeen": {
+  "message": "✓ すべて視聴済みにする"
+ },
+ "markAllSeenN": {
+  "message": "✓ すべて視聴済みにする ($1)"
+ },
+ "markSeen": {
+  "message": "視聴済みにする"
+ },
+ "markUnseen": {
+  "message": "未視聴にする"
+ },
+ "seenTag": {
+  "message": "視聴済み"
+ },
+ "addToPlaylist": {
+  "message": "再生リストに追加"
+ },
+ "addToPlaylistBtn": {
+  "message": "＋ 再生リストに追加"
+ },
+ "addUnwatchedTip": {
+  "message": "未視聴の動画（最大 50 本）を再生リストに追加"
+ },
+ "playlistBtn": {
+  "message": "＋ 再生リスト"
+ },
+ "loadingVideos": {
+  "message": "動画を読み込み中…"
+ },
+ "allSeen": {
+  "message": "すべて視聴済みです。🎉"
+ },
+ "noRecentVideo": {
+  "message": "最近の動画はありません。"
+ },
+ "noVideo": {
+  "message": "動画はありません。"
+ },
+ "onlyFirstN": {
+  "message": "この表示では最初の $1 チャンネルのみが対象です。すべて見るにはグループを小さく分けてください。"
+ },
+ "loadingNofM": {
+  "message": "読み込み中… $1 / $2 チャンネル"
+ },
+ "nFailedLoad": {
+  "message": "$1 チャンネルを読み込めませんでした。"
+ },
+ "hideWatched": {
+  "message": "視聴済みを非表示"
+ },
+ "hideShorts": {
+  "message": "ショートを非表示"
+ },
+ "loadingPlaylists": {
+  "message": "再生リストを読み込み中…"
+ },
+ "addNTo": {
+  "message": "$1 本の動画の追加先:"
+ },
+ "addTo": {
+  "message": "追加先:"
+ },
+ "addNVideosTo": {
+  "message": "$1 本の動画の追加先…"
+ },
+ "addToEllipsis": {
+  "message": "追加先…"
+ },
+ "cantReadPlaylists": {
+  "message": "再生リストを読み込めません: $1"
+ },
+ "addedCheck": {
+  "message": "✓ 追加済み"
+ },
+ "alreadyIn": {
+  "message": "追加済み"
+ },
+ "watchLater": {
+  "message": "後で見る"
+ },
+ "settingsTitle": {
+  "message": "設定"
+ },
+ "setSidebar": {
+  "message": "YouTube のサイドバーに「マイグループ」を表示"
+ },
+ "setOwnerButton": {
+  "message": "登録ボタンの横に「整理」ボタンを表示"
+ },
+ "setPrompt": {
+  "message": "チャンネル登録時に整理を提案する"
+ },
+ "setAutoSync": {
+  "message": "登録チャンネルを 1 日 1 回自動で同期する"
+ },
+ "setHideShorts": {
+  "message": "動画リストでショートを非表示"
+ },
+ "setHideWatched": {
+  "message": "視聴済みの動画を非表示"
+ },
+ "setSubsFilter": {
+  "message": "YouTube の登録チャンネルページにグループフィルタを表示"
+ },
+ "setShortcuts": {
+  "message": "YouTube でキーボードショートカットを使う（Alt+G, 1-9, ←/→, P, M）"
+ },
+ "setHoverCard": {
+  "message": "名前やアイコンにマウスを重ねるとチャンネルカードを表示（登録・整理つき）"
+ },
+ "themeLabel": {
+  "message": "管理ページのテーマ:"
+ },
+ "themeYt": {
+  "message": "YouTube と同じ"
+ },
+ "themeLight": {
+  "message": "ライト"
+ },
+ "themeDark": {
+  "message": "ダーク"
+ },
+ "notifyEvery": {
+  "message": "通知のために新着動画を確認する間隔:"
+ },
+ "notifyHint": {
+  "message": "通知はグループごとに有効にします（グループ横の ✎）。"
+ },
+ "backupDevices": {
+  "message": "バックアップとデバイス"
+ },
+ "setSyncGroups": {
+  "message": "デバイス間でグループを同期する（このブラウザのアカウント経由）"
+ },
+ "syncGroupsHint": {
+  "message": "Chrome ↔ Chrome または Firefox ↔ Firefox（ブラウザの同期が有効な場合）。有効にすると、最後に変更されたデバイスのグループが他のデバイスのグループを置き換えます。"
+ },
+ "downloadsDenied": {
+  "message": "ダウンロードの許可が拒否されました。"
+ },
+ "setAutoBackup": {
+  "message": "グループが変わるたびにファイルへ自動コピー（ダウンロード/Subnest）"
+ },
+ "backupSaved": {
+  "message": "ダウンロード/Subnest にバックアップを保存しました。"
+ },
+ "backupNow": {
+  "message": "今すぐバックアップ"
+ },
+ "checkDone": {
+  "message": "確認しました。"
+ },
+ "checkNotifNow": {
+  "message": "今すぐ通知を確認"
+ },
+ "nSortedAuto": {
+  "message": "$1 チャンネルを自動で整理しました。"
+ },
+ "nothingToSort": {
+  "message": "整理するチャンネルはありません（またはルールが未設定です）。"
+ },
+ "applyAllRules": {
+  "message": "すべてのルールを適用"
+ },
+ "diagnostic": {
+  "message": "診断"
+ },
+ "diagHint": {
+  "message": "うまく動かない場合は、テストを実行してレポートをコピーし、送ってください。"
+ },
+ "testYt": {
+  "message": "YouTube への接続をテスト"
+ },
+ "copyReport": {
+  "message": "レポートをコピー"
+ },
+ "clearLog": {
+  "message": "ログを消去"
+ },
+ "testRunning": {
+  "message": "テスト中…（バックグラウンドで YouTube のタブが開くことがあります）"
+ },
+ "reportCopied": {
+  "message": "レポートをクリップボードにコピーしました。"
+ },
+ "selectAndCopy": {
+  "message": "レポートを選択してコピーしてください（Ctrl+C）。"
+ },
+ "groupTip": {
+  "message": "$1 · $2"
+ },
+ "organize": {
+  "message": "整理"
+ },
+ "organizeX": {
+  "message": "$1 を整理"
+ },
+ "organizeXTip": {
+  "message": "「$1」をグループに整理"
+ },
+ "thisChannel": {
+  "message": "このチャンネル"
+ },
+ "inGroupsTip": {
+  "message": "整理先: $1"
+ },
+ "organizeThisTip": {
+  "message": "このチャンネルをグループに整理"
+ },
+ "shortcutsHint": {
+  "message": "ショートカット: Alt+G 開く/閉じる · 1-9 または ←/→ グループ切替 · P すべて再生 · M すべて視聴済み · Esc 閉じる"
+ },
+ "groupEmptyYt": {
+  "message": "このグループは空です。チャンネルか動画を開いて「整理」を使ってください。"
+ },
+ "organizeIn": {
+  "message": "整理先…"
+ },
+ "subscribedOrganize": {
+  "message": "登録しました！整理先…"
+ },
+ "addedByRule": {
+  "message": "自動ルールで追加"
+ },
+ "autoTag": {
+  "message": "自動"
+ },
+ "cantLoadChannel": {
+  "message": "このチャンネルを読み込めません。"
+ },
+ "sortRecent": {
+  "message": "新しい順"
+ },
+ "sortPopular": {
+  "message": "人気順"
+ },
+ "sortOldest": {
+  "message": "古い順"
+ },
+ "sortUnavailable": {
+  "message": "このチャンネルでは並べ替えできません。"
+ },
+ "videosUnavailable": {
+  "message": "動画を取得できません。"
+ },
+ "approxRanking": {
+  "message": "おおよその順位です（最近の動画のみ）。"
+ },
+ "confirmUnsubBtn": {
+  "message": "登録解除を確定"
+ },
+ "unsubscribing": {
+  "message": "登録解除中…"
+ },
+ "subscribing": {
+  "message": "登録中…"
+ },
+ "autoOrganizedIn": {
+  "message": "自動で整理しました: $1"
+ },
+ "failedRetry": {
+  "message": "失敗 — 再試行"
+ },
+ "subscribed": {
+  "message": "登録済み ✓"
+ },
+ "subscribe": {
+  "message": "登録"
+ },
+ "groupsLabel": {
+  "message": "グループ:"
+ },
+ "removeFromThisGroup": {
+  "message": "このグループから外す"
+ },
+ "addToThisGroup": {
+  "message": "このグループに追加"
+ },
+ "viewChannel": {
+  "message": "チャンネルを見る"
+ },
+ "ytReplied": {
+  "message": "YouTube の応答: $1"
+ },
+ "ytError": {
+  "message": "YouTube エラー $1"
+ },
+ "notLoggedIn": {
+  "message": "このブラウザで YouTube にログインしていません。"
+ },
+ "cantReadSubsPage": {
+  "message": "登録チャンネルのページを読み込めません（YouTube の仕様が変わった可能性があります）。"
+ },
+ "nothingToAdd": {
+  "message": "追加するものはありません。"
+ },
+ "ytRefused": {
+  "message": "YouTube に拒否されました: $1"
+ },
+ "videosTabUnreadable": {
+  "message": "動画タブを読み込めません"
+ },
+ "notifMany": {
+  "message": "$1: 新着動画 $2 本"
+ },
+ "notifOne": {
+  "message": "$1: $2"
+ },
+ "newTag": {
+  "message": "新着"
+ },
+ "focusMode": {
+  "message": "集中モード"
+ },
+ "focusTitle": {
+  "message": "集中モード"
+ },
+ "focusOn": {
+  "message": "集中モードを有効にする"
+ },
+ "focusHome": {
+  "message": "ホーム（おすすめ）の代わりに登録チャンネルを表示"
+ },
+ "focusRelated": {
+  "message": "動画の横のおすすめを非表示"
+ },
+ "focusEndscreen": {
+  "message": "動画終了時のサムネイルを非表示"
+ },
+ "focusShorts": {
+  "message": "ショートをすべて非表示"
+ },
+ "focusComments": {
+  "message": "コメントを非表示"
+ },
+ "shortsAsVideo": {
+  "message": "ショートを通常のプレーヤーで開く"
+ },
+ "muteTitle": {
+  "message": "どこでも非表示"
+ },
+ "muteHint": {
+  "message": "これらの語とチャンネルは、ホーム・検索・おすすめから消えます。チャンネルを隠すには、カードの「🚫 非表示」を使います。"
+ },
+ "mutePlaceholder": {
+  "message": "非表示にするキーワード（カンマ区切り）"
+ },
+ "unmute": {
+  "message": "非表示を解除"
+ },
+ "noMutedChannels": {
+  "message": "非表示のチャンネルはありません。"
+ },
+ "muteChannel": {
+  "message": "非表示"
+ },
+ "muteChannelTip": {
+  "message": "このチャンネルをどこでも非表示（ホーム・検索・おすすめ）"
+ },
+ "playbackTitle": {
+  "message": "再生"
+ },
+ "speedPerChannel": {
+  "message": "チャンネルごとに再生速度を記憶する"
+ },
+ "trackProgress": {
+  "message": "途中まで見た動画（「視聴中」リスト）と各チャンネルを最後に見た日時を記録する"
+ },
+ "clearSpeeds": {
+  "message": "記憶した速度を消去"
+ },
+ "speedsCleared": {
+  "message": "速度を消去しました。"
+ },
+ "clearHistory": {
+  "message": "履歴を消去（視聴中・最終視聴）"
+ },
+ "clearHistoryConfirm": {
+  "message": "「視聴中」リストとチャンネルの最終視聴日を消去しますか？"
+ },
+ "historyCleared": {
+  "message": "履歴を消去しました。"
+ },
+ "speedSaved": {
+  "message": "$2 の再生速度 $1 を記憶しました"
+ },
+ "speedReset": {
+  "message": "$1 は通常の速度に戻しました"
+ },
+ "speedApplied": {
+  "message": "再生速度 $1（$2）"
+ },
+ "inProgress": {
+  "message": "視聴中"
+ },
+ "inProgressTip": {
+  "message": "途中まで見た動画"
+ },
+ "noProgress": {
+  "message": "視聴中の動画はありません。"
+ },
+ "remaining": {
+  "message": "残り $1"
+ },
+ "resumeAt": {
+  "message": "$1 / $2 で停止"
+ },
+ "removeFromProgress": {
+  "message": "リストから削除"
+ },
+ "clearProgress": {
+  "message": "リストを空にする"
+ },
+ "clearProgressConfirm": {
+  "message": "視聴中の動画リストを空にしますか？"
+ },
+ "durAll": {
+  "message": "すべての長さ"
+ },
+ "durShort": {
+  "message": "10 分未満"
+ },
+ "durMid": {
+  "message": "10〜30 分"
+ },
+ "durLong": {
+  "message": "30 分超"
+ },
+ "iHave": {
+  "message": "使える時間"
+ },
+ "minutes": {
+  "message": "分"
+ },
+ "budgetPlay": {
+  "message": "$1 本 · $2"
+ },
+ "budgetNone": {
+  "message": "この時間に収まる未視聴の動画はありません。"
+ },
+ "durLoading": {
+  "message": "再生時間を取得中…"
+ },
+ "undoUnsub": {
+  "message": "この $1 チャンネルを再登録"
+ },
+ "undoUnsubHint": {
+  "message": "前回の一括登録解除: $1"
+ },
+ "watchedAgo": {
+  "message": "最終視聴 $1"
+ },
+ "neverWatched": {
+  "message": "未視聴"
+ },
+ "perMonth": {
+  "message": "月 $1 本"
+ },
+ "trackingSince": {
+  "message": "「最終視聴」の記録開始: $1"
+ },
+ "quickSelect": {
+  "message": "クイック選択…"
+ },
+ "qsVisible": {
+  "message": "表示中のすべてのチャンネル"
+ },
+ "qsInvert": {
+  "message": "選択を反転"
+ },
+ "qsNever": {
+  "message": "一度も見ていないもの"
+ },
+ "qsNotWatched6": {
+  "message": "6 か月以上見ていないもの"
+ },
+ "qsInactive6": {
+  "message": "6 か月以上新しい動画がないもの"
+ },
+ "qsExcept": {
+  "message": "一部のグループ以外すべて…"
+ },
+ "qsNone": {
+  "message": "選択しない"
+ },
+ "qsExceptTitle": {
+  "message": "これらのグループ以外すべて"
+ },
+ "qsExceptHint": {
+  "message": "表示中のチャンネルを選択します（チェックしたグループのチャンネルを除く）。"
+ },
+ "sortLastWatched": {
+  "message": "最後に見たのが古い順"
+ },
+ "sortLastVideo": {
+  "message": "最新動画が古い順"
+ },
+ "sortFrequency": {
+  "message": "投稿が多い順"
+ },
+ "watchFilterTip": {
+  "message": "チャンネルを最後に見た時期で絞り込む"
+ },
+ "wfAny": {
+  "message": "視聴: すべて"
+ },
+ "wfNever": {
+  "message": "一度も見ていない"
+ },
+ "wf1": {
+  "message": "1 か月以上見ていない"
+ },
+ "wf3": {
+  "message": "3 か月以上見ていない"
+ },
+ "wf6": {
+  "message": "6 か月以上見ていない"
+ },
+ "wf12": {
+  "message": "1 年以上見ていない"
+ },
+ "importHistory": {
+  "message": "YouTube の再生履歴をインポート"
+ },
+ "importHistoryHint": {
+  "message": "インポートしないと、$1 以降に見た動画しかわからないため、ほとんどが「一度も見ていない」になります。"
+ },
+ "historyImporting": {
+  "message": "YouTube の再生履歴を読み込み中…（1 分ほどかかることがあります）"
+ },
+ "historyImported": {
+  "message": "履歴をインポートしました: 動画 $1 本、チャンネル $2 件。"
+ },
+ "historyEmpty": {
+  "message": "履歴が空です。YouTube アカウントで履歴がオフになっている可能性があります。"
+ },
+ "historyUnreadable": {
+  "message": "YouTube の履歴ページを読み込めません。"
+ },
+ "addedUnknownHint": {
+  "message": "YouTube は登録日を提供していないため、この並べ替えは今後登録するチャンネルにのみ有効です。"
+ },
+ "addedOn": {
+  "message": "登録日 $1"
+ },
+ "sortLive": {
+  "message": "ライブ"
+ },
+ "liveNow": {
+  "message": "ライブ配信中"
+ },
+ "upcoming": {
+  "message": "配信予定"
+ },
+ "scheduledFor": {
+  "message": "配信予定: $1"
+ },
+ "noLives": {
+  "message": "このチャンネルにライブ配信はありません。"
+ },
+ "extUpdated": {
+  "message": "拡張機能が更新されました。再度有効にするにはページを再読み込みしてください。"
+ },
+ "reloadPage": {
+  "message": "再読み込み"
+ },
+ "setCloudBackup": {
+  "message": "ブラウザのアカウントに自動バックアップ（ブラウザの同期が有効なら再インストール後も復元可能）"
+ },
+ "cloudStatus": {
+  "message": "アカウント内の最新バックアップ: $1（グループ $2、チャンネル $3）。"
+ },
+ "noCloudBackup": {
+  "message": "ブラウザのアカウントにバックアップが見つかりません。"
+ },
+ "cloudBackupNow": {
+  "message": "今すぐアカウントにバックアップ"
+ },
+ "cloudSaved": {
+  "message": "ブラウザのアカウントに保存しました。"
+ },
+ "restoreFromCloud": {
+  "message": "アカウントから復元"
+ },
+ "restoreFromFile": {
+  "message": "ファイルから復元…"
+ },
+ "restoreConfirm": {
+  "message": "アカウントのバックアップにあるグループとチャンネルを現在のデータに追加しますか？（何も削除されません）"
+ },
+ "restoreFound": {
+  "message": "$1 のバックアップがアカウントに見つかりました（グループ $2、チャンネル $3）。"
+ },
+ "restore": {
+  "message": "復元"
+ },
+ "ignore": {
+  "message": "無視"
+ },
+ "restoredOk": {
+  "message": "復元しました: グループ $1、チャンネル $2。画像と登録状況を更新するには YouTube と同期してください。"
+ },
+ "backupPrompt": {
+  "message": "グループを守りましょう: 拡張機能が削除されても復元できるよう、ファイルへの自動コピーも有効にしてください。"
+ },
+ "enable": {
+  "message": "有効にする"
+ },
+ "later": {
+  "message": "後で"
+ },
+ "topic_sport": {
+  "message": "スポーツ"
+ },
+ "topic_fitness": {
+  "message": "フィットネス"
+ },
+ "topic_gaming": {
+  "message": "ゲーム"
+ },
+ "topic_music": {
+  "message": "音楽"
+ },
+ "topic_cooking": {
+  "message": "料理"
+ },
+ "topic_science": {
+  "message": "科学"
+ },
+ "topic_tech": {
+  "message": "テック"
+ },
+ "topic_coding": {
+  "message": "プログラミング"
+ },
+ "topic_travel": {
+  "message": "旅行"
+ },
+ "topic_news": {
+  "message": "ニュース"
+ },
+ "topic_politics": {
+  "message": "政治"
+ },
+ "topic_history": {
+  "message": "歴史"
+ },
+ "topic_finance": {
+  "message": "お金・投資"
+ },
+ "topic_cars": {
+  "message": "車・バイク"
+ },
+ "topic_movies": {
+  "message": "映画"
+ },
+ "topic_anime": {
+  "message": "アニメ"
+ },
+ "topic_humor": {
+  "message": "お笑い"
+ },
+ "topic_education": {
+  "message": "学び"
+ },
+ "topic_languages": {
+  "message": "語学"
+ },
+ "topic_nature": {
+  "message": "自然・動物"
+ },
+ "topic_diy": {
+  "message": "DIY"
+ },
+ "topic_beauty": {
+  "message": "美容"
+ },
+ "topic_art": {
+  "message": "アート"
+ },
+ "topic_kids": {
+  "message": "キッズ"
+ },
+ "topic_podcast": {
+  "message": "ポッドキャスト"
+ },
+ "topic_asmr": {
+  "message": "ASMR"
+ },
+ "topic_space": {
+  "message": "宇宙"
+ },
+ "quickFilters": {
+  "message": "クイックフィルタ:"
+ },
+ "noQuickFilters": {
+  "message": "チャンネルの情報がまだ足りません。"
+ },
+ "improveSearch": {
+  "message": "検索を改善"
+ },
+ "improveSearchTip": {
+  "message": "各チャンネルの最近の動画を読み込み、トピックと言語を判別します"
+ }
+}
